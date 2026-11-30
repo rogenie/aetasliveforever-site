@@ -1800,6 +1800,81 @@ article("/hair/prp-hair-loss-women/", "/hair/", "Hair",
   ("U.S. Food and Drug Administration. 510(k) summary BK230807 (platelet and plasma separator for bone graft handling)", "https://www.fda.gov/files/vaccines,%20blood%20&%20biologics/published/BK230807-Summary.pdf"),
   ("U.S. Food and Drug Administration. 510(k) summary BK241083 (PRP device for bone graft handling)", "https://www.fda.gov/files/vaccines,%20blood%20&%20biologics/published/bk241083-summary.pdf")]),
 
+article("/hair/saw-palmetto-hair-women/", "/hair/", "Hair",
+ "Saw Palmetto for Women's Hair Loss: What Evidence Says",
+ "Saw palmetto for women&rsquo;s hair loss: what the evidence says",
+ "Does saw palmetto help thinning hair in women? What the small trials found, who was studied, who paid, and NIH safety information.",
+ "2026-11-30",
+ "Saw palmetto, a supplement made from a small palm tree, shows up in many &ldquo;hair growth&rdquo; supplements. It&rsquo;s often pitched as a natural alternative to prescription hair-loss drugs. Here&rsquo;s what the human studies actually tested, and how few of them included women.",
+ "There&rsquo;s very little evidence for saw palmetto in women&rsquo;s hair loss. Most studies are small, short and in men, and the federal agency that tracks herbal products says the evidence is too limited to reach conclusions. <b>The only placebo-controlled trial that enrolled many women had 30 of them, lasted 90 days and was paid for by the extract&rsquo;s maker.</b>",
+ "human-trial",
+ [("Best evidence", "A 2020 systematic review of 9 studies (381 people, mostly men), plus a 2025 randomized, placebo-controlled trial in 60 adults, half of them women (90-day results)"),
+  ("Women included?", "Barely. Most trials in the 2020 review were in men. The 2025 trial included 30 women, 20 of whom got the extract"),
+  ("Dose or protocol tested", "Oral extracts of 100&ndash;320 mg a day in the reviewed studies, some combined with other ingredients; topical lotions in others. The 2025 trial tested one 160 mg capsule a day"),
+  ("Bottom line", "Unproven for women&rsquo;s hair loss. Generally well tolerated in studies, but safety data come mainly from men, and NIH says it may be unsafe in pregnancy or breastfeeding")],
+ """<h2>What is saw palmetto, and why is it linked to hair?</h2>
+<p>Saw palmetto (<i>Serenoa repens</i>) is sold as a dietary supplement, mainly for prostate symptoms in men and for male pattern baldness, according to the National Center for Complementary and Integrative Health (NCCIH), part of NIH.</p>
+<p>The hair idea comes from hormones. A 2020 systematic review in <i>Skin Appendage Disorders</i> (Evron et al.) describes saw palmetto as a nonselective blocker of 5-alpha reductase, the enzyme that turns testosterone into DHT (dihydrotestosterone).</p>
+<p>That&rsquo;s a plausible mechanism, not proof. The same review notes that experts disagree about how much saw palmetto actually changes androgen-related measures in people. And for its best-studied use, an enlarged prostate (BPH), <b>NCCIH says saw palmetto is probably not helpful</b>: a 2023 review of 27 studies in men found little or no benefit for symptoms when it was taken alone.</p>
+
+<h2>Does saw palmetto work for hair loss? What the review found</h2>
+<p>The 2020 systematic review searched for human studies of oral or topical saw palmetto in hair disorders. It found 9 articles covering 381 patients: a handful of randomized trials, two cohort studies (groups followed over time without a placebo group) and case reports. Most studied androgenetic alopecia, the medical name for pattern hair loss.</p>
+<table>
+<tr><th>Study (in the review)</th><th>Who</th><th>What was tested</th><th>Main finding</th></tr>
+<tr><td>Morganti et al.</td><td>60 men and women</td><td>Saw palmetto lotion vs. a lotion without it, 50 weeks</td><td>Hair count up 27% vs. about 14% with the comparison lotion</td></tr>
+<tr><td>Prager et al.</td><td>26 men</td><td>Capsule of saw palmetto plus beta-sitosterol vs. placebo, up to 25 weeks</td><td>Ratings of hair-loss arrest and overall quality improved 60% from baseline vs. 11% on placebo</td></tr>
+<tr><td>Rossi et al.</td><td>100 men</td><td>320 mg saw palmetto vs. 1 mg finasteride daily, 24 months</td><td>Hair scores improved in 68% on finasteride vs. 38% on saw palmetto</td></tr>
+</table>
+<p>Notice who was studied. <b>In the review&rsquo;s table of studies, almost every trial enrolled only men.</b> Several tested products that mixed saw palmetto with other ingredients, so it&rsquo;s hard to know what did the work. And in the one head-to-head trial, saw palmetto did worse than finasteride.</p>
+<p>The review&rsquo;s authors concluded that robust, high-quality data are lacking, and that larger randomized trials of saw palmetto on its own are needed to confirm whether it works and to look for long-term side effects.</p>
+
+<h2>Saw palmetto for women: the one recent trial</h2>
+<p>The study with the most women is a 2025 trial in the <i>Journal of Cosmetic Dermatology</i> (Ablon), registered on ClinicalTrials.gov.</p>
+<ul>
+<li><b>Who:</b> 60 healthy adults aged 25 to 65 with self-perceived thinning hair; average age about 50. Half were women (20 on the extract, 10 on placebo). People who had recently started hormonal birth control or hormone therapy were excluded, as were pregnant and breastfeeding women.</li>
+<li><b>Design:</b> randomized, double-blind, placebo-controlled. The placebo was a look-alike capsule of palm oil.</li>
+<li><b>What was tested:</b> one capsule a day of a proprietary saw palmetto fatty-acid extract (160 mg).</li>
+<li><b>How long:</b> 90 days. The paper reports these as preliminary results from a study planned to run six months.</li>
+<li><b>Measured:</b> hair counts per square centimeter using a scalp camera, plus investigator and self ratings.</li>
+</ul>
+<p><b>Found:</b> In the front of the scalp, terminal (thick, full-length) hair counts rose by an average of 11.3 hairs/cm&sup2; on the extract vs. 2.7 on placebo, a statistically significant difference. Investigators rated hair quality as improved in 80% of the extract group vs. 50% of the placebo group. No side effects related to the product were reported.</p>
+<p>The limits matter here:</p>
+<ul>
+<li><b>Results weren&rsquo;t reported for women vs. placebo separately.</b> A subgroup of 15 women past childbearing age was analyzed, but only against their own starting point, because the paper says there was no matching placebo group.</li>
+<li>It&rsquo;s small and short, with only 20 people on placebo.</li>
+<li><b>The study was sponsored by the company that makes the extract,</b> and it had a single author.</li>
+<li>Some numbers differ between the paper&rsquo;s tables and its text.</li>
+</ul>
+
+<h2>Is saw palmetto safe for women?</h2>
+<p>According to NCCIH, saw palmetto is generally well tolerated and has been used safely in research studies for up to 3 years. Side effects are mild and infrequent and may include digestive symptoms, dizziness and headache.</p>
+<p>Two cautions from NIH matter for women in particular:</p>
+<ul>
+<li><b>Pregnancy and breastfeeding:</b> NCCIH says saw palmetto may be unsafe during pregnancy or while breastfeeding.</li>
+<li><b>Most safety data come from men.</b> An NCCIH clinical digest notes that little is known about saw palmetto&rsquo;s safety or side effects in women.</li>
+</ul>
+<p>NCCIH doesn&rsquo;t list specific drug interactions, but advises anyone taking medicine to talk with a health care provider before using any herbal product, because some herbs and medicines interact in harmful ways. Hormonal birth control and menopause hormone therapy count as medicines here too. Supplements aren&rsquo;t approved by the FDA before they&rsquo;re sold, so what&rsquo;s in a given bottle may not match what a trial tested.</p>
+
+<h2>What this means for you</h2>
+<ul class="ticks">
+<li><b>Find the cause first.</b> Thinning in your 40s can come from low iron, thyroid problems, hormonal shifts or a shedding episode; see <a href="/hair/female-hair-loss-causes/">the main causes of hair loss in women</a> and <a href="/hair/hair-thinning-perimenopause/">hair thinning in perimenopause</a>.</li>
+<li><b>Saw palmetto is unproven for women.</b> The evidence is small, short, mostly in men, and the main trial in women was industry-funded.</li>
+<li><b>Treatments with more evidence exist,</b> such as <a href="/hair/minoxidil-for-women/">minoxidil</a> and, off-label, <a href="/hair/spironolactone-hair-loss-women/">spironolactone</a>. For another popular supplement, see <a href="/hair/pumpkin-seed-oil-hair/">pumpkin seed oil</a>.</li>
+<li><b>Talk to your clinician</b> before taking it, especially if you&rsquo;re pregnant, trying to conceive, breastfeeding, or take any medicine or hormones.</li>
+</ul>
+<h3>Questions to ask a board-certified dermatologist</h3>
+<ul>
+<li>What type of hair loss do I have, and which tests should I get?</li>
+<li>Is there any reason saw palmetto would be a poor fit with my medications or hormone use?</li>
+<li>Which treatments have the strongest evidence for my type of hair loss?</li>
+<li>How long should I try something before deciding whether it works?</li>
+</ul>
+<p>More on thinning, shedding and treatments in <a href="/hair/">Hair</a>.</p>""",
+ [("Evron E, Juhasz M, Babadjouni A, Mesinkovska NA. Natural Hair Supplement: Friend or Foe? Saw Palmetto, a Systematic Review in Alopecia. Skin Appendage Disorders, 2020;6(6):329&ndash;337", "https://pmc.ncbi.nlm.nih.gov/articles/PMC7706486/"),
+  ("Ablon G. The Safety and Efficacy of a Proprietary Bioactive Fatty Acids Extract From Saw Palmetto (Serenoa repens) for Promoting Hair Growth and Reducing Hair Loss in Adults With Self-Perceived Thinning Hair: 90-Day Results. Journal of Cosmetic Dermatology, 2025;24(12):e70585", "https://pmc.ncbi.nlm.nih.gov/articles/PMC12665258/"),
+  ("National Center for Complementary and Integrative Health (NIH). Saw Palmetto: Usefulness and Safety", "https://www.nccih.nih.gov/health/saw-palmetto"),
+  ("National Center for Complementary and Integrative Health (NIH). Spotlight on Saw Palmetto: What the Science Says (clinical digest)", "https://www.nccih.nih.gov/health/providers/digest/spotlight-on-saw-palmetto-science")]),
+
 ]
 
 # Articles Vita pulled in the review sheet: never built or listed (paths in _src/pulled.json).
