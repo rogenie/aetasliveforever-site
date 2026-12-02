@@ -320,11 +320,12 @@
    "hub": "skin",
    "path": "/skin/collagen-supplements-skin-evidence/",
    "title": "Collagen supplements for skin: what trials show",
-   "status": "todo",
+   "status": "published",
    "kind": "evergreen",
    "brief": {
     "angle": "Meta-analyses of oral collagen peptides on skin elasticity/hydration, industry funding caveat, doses tested, women studied, what's unknown."
-   }
+   },
+   "url": "https://aetasliveforever.com/skin/collagen-supplements-skin-evidence/"
   },
   {
    "date": "2026-12-04",

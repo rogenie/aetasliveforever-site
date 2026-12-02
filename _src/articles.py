@@ -1875,6 +1875,70 @@ article("/hair/saw-palmetto-hair-women/", "/hair/", "Hair",
   ("National Center for Complementary and Integrative Health (NIH). Saw Palmetto: Usefulness and Safety", "https://www.nccih.nih.gov/health/saw-palmetto"),
   ("National Center for Complementary and Integrative Health (NIH). Spotlight on Saw Palmetto: What the Science Says (clinical digest)", "https://www.nccih.nih.gov/health/providers/digest/spotlight-on-saw-palmetto-science")]),
 
+article("/skin/collagen-supplements-skin-evidence/", "/skin/", "Skin",
+ "Collagen Supplements for Skin: What Trials Show",
+ "Collagen supplements for skin: what the trials show",
+ "Do collagen supplements improve skin hydration and elasticity? What the meta-analyses found, who paid for the trials, and why the evidence is disputed.",
+ "2026-12-02",
+ "Collagen powders and drinks promise plumper, smoother skin, and they&rsquo;re marketed heavily to women in midlife. There are dozens of small trials behind the claims. Here&rsquo;s what they show when you pool them, and what happens when independent researchers look again.",
+ "Pooled trials of oral collagen show a moderate improvement in skin hydration and elasticity, but most of those trials were small, short and run or paid for by supplement makers. <b>A 2026 independent re-analysis of the main meta-analyses found no evidence of benefit once those problems were taken into account.</b> The honest answer: unproven, not disproven.",
+ "review",
+ [("Best evidence", "A 2023 meta-analysis of 26 randomized controlled trials (1,721 participants), and a 2026 independent re-analysis of it and an earlier 2021 meta-analysis"),
+  ("Women included?", "Yes. Almost all participants in the pooled trials were women"),
+  ("Dose or protocol tested", "Oral hydrolyzed collagen, from about 0.25 g up to 10&ndash;12 g a day, for 2 to 12 weeks in most trials"),
+  ("Bottom line", "A possible small effect on skin measurements, weakened by industry funding, short trials and inconsistent methods. Not proven to change how skin ages")],
+ """<h2>What are collagen supplements?</h2>
+<p>Collagen is the main structural protein in skin. Supplements usually contain <b>hydrolyzed collagen</b> (also called collagen peptides): collagen broken into small pieces so it dissolves in drinks. In the trials reviewed below, most products came from fish, with a few from cow, pig or chicken sources, and many didn&rsquo;t say.</p>
+<p>The marketing idea is simple: eat collagen, make more collagen. Your body actually digests it into amino acids and short peptides like any other protein, so whether it reaches your skin in a useful way is exactly what trials need to test.</p>
+
+<h2>Do collagen supplements work for skin? What the 2023 meta-analysis found</h2>
+<p>A meta-analysis pools the results of many trials. The largest recent one, published in <i>Nutrients</i> in 2023 (Pu et al.), searched for randomized controlled trials published before December 2022 in healthy adults.</p>
+<ul>
+<li><b>Who:</b> 26 trials with 1,721 participants. In the paper&rsquo;s table of studies, the large majority were women, with ages ranging from the early 20s to over 65.</li>
+<li><b>What was tested:</b> oral hydrolyzed collagen vs. placebo. Trials that combined collagen with other supplements were excluded.</li>
+<li><b>How long:</b> 2 to 12 weeks in most trials.</li>
+<li><b>Measured:</b> skin hydration and skin elasticity, using instruments placed on the skin.</li>
+</ul>
+<p><b>Found:</b> Collagen groups did better than placebo on both measures. The pooled effect on hydration (18 trials) was a standardized mean difference of 0.63, and on elasticity (19 trials) 0.72. These are standardized scores that let different measurements be combined; values around this size are usually read as a moderate effect.</p>
+<p>The authors called the results promising, but said their risk-of-bias check found several biases in the included trials and that <b>larger randomized trials are needed to confirm the findings.</b></p>
+
+<h2>Why the collagen evidence is disputed</h2>
+<p>In 2026, researchers in Dublin and London (Grimes and Mahto) published a re-analysis in the <i>Journal of Cosmetic Dermatology</i>. They went back through the 2023 meta-analysis above and an earlier one from 2021 (de Miranda et al., 19 trials, 1,125 participants).</p>
+<table>
+<tr><th>Problem they found</th><th>What it means</th></tr>
+<tr><td>Results varied hugely between trials</td><td>Heterogeneity (a measure of how much trials disagree) was 70% for hydration and 84% for elasticity in the 2023 analysis, and 93&ndash;98% in the 2021 one. Pooling such different trials into one number is shaky.</td></tr>
+<tr><td>Doses differed more than 40-fold</td><td>From about 0.25 g to 10 g a day. When the authors re-ran the analysis, higher doses didn&rsquo;t produce bigger effects, which you&rsquo;d expect if collagen were doing the work.</td></tr>
+<tr><td>Measurements were mixed</td><td>Some results were grouped or labeled under the wrong measurement type.</td></tr>
+<tr><td>Most trials were industry-run or sponsored</td><td>See below.</td></tr>
+</table>
+<p>The funding pattern is the striking part. In the 2023 analysis, 13 of the 16 hydration trials they examined were conducted or sponsored by industry, and 6 of those 13 found a significant benefit. <b>None of the 3 independent trials found a significant benefit.</b> The 2021 analysis showed the same pattern: none of the non-industry trials for hydration or elasticity were positive.</p>
+<p>The re-analysis also notes that many trials had fewer than 100 participants and typically lasted 8 to 12 weeks, too short to say anything about long-term skin aging. Its conclusion: <b>it did not find evidence of benefit from the existing collagen studies.</b></p>
+
+<h2>Collagen supplements for skin over 40: what we still don&rsquo;t know</h2>
+<ul>
+<li><b>Whether effects are real or a product of who ran the trials.</b> Independent, larger trials are the missing piece.</li>
+<li><b>Whether instrument readings translate into skin you can see.</b> Hydration and elasticity readings aren&rsquo;t the same as fewer wrinkles.</li>
+<li><b>What happens past 3 months.</b> Few trials ran longer.</li>
+<li><b>Whether any particular source, dose or form matters.</b> The 2023 authors saw hydration results vary by collagen source and duration, but the re-analysis found no dose effect.</li>
+</ul>
+
+<h2>How collagen supplements are regulated</h2>
+<p>Collagen is sold in the US as a dietary supplement. According to the FDA, it has no authority to approve dietary supplements for safety or effectiveness before they&rsquo;re sold, and it doesn&rsquo;t test them first. Manufacturers are responsible for making sure their products are safe and labeled accurately.</p>
+<p>Labels may make &ldquo;structure/function&rdquo; claims (for example, about supporting skin), which the FDA does not approve in advance. A supplement may not legally claim to treat, cure or prevent a disease. <b>So a claim on a collagen tub is the maker&rsquo;s claim, not an FDA finding.</b> The product in a jar also may not match what any trial tested.</p>
+
+<h2>The honest bottom line</h2>
+<ul class="ticks">
+<li><b>Collagen for skin is unproven, not disproven.</b> Pooled trials look moderately positive; independent trials so far don&rsquo;t.</li>
+<li><b>Be wary of before-and-after claims.</b> Most of the supporting trials were paid for or run by the industry selling collagen.</li>
+<li><b>Look at better-studied options too.</b> See what trials show for <a href="/skin/red-light-therapy-skin-over-40/">red light therapy for skin over 40</a> and <a href="/procedures/microneedling-skin-over-40/">microneedling</a>, and how much <a href="/meal-plans/protein-needs-women-over-40/">protein women over 40 need</a> from food.</li>
+<li><b>Talk to your clinician</b> before starting any supplement, especially if you&rsquo;re pregnant, breastfeeding, take medication or have a food allergy. The FDA gives the same advice.</li>
+</ul>
+<p>Thinking about collagen for hair instead? See <a href="/hair/collagen-for-hair/">collagen supplements for hair</a> and <a href="/hair/biotin-for-hair/">biotin for hair</a>. More on skin aging in <a href="/skin/">Skin</a>.</p>""",
+ [("Pu SY, Huang YL, Pu CM, Kang YN, Hoang KD, Chen KH, Chen C. Effects of Oral Collagen for Skin Anti-Aging: A Systematic Review and Meta-Analysis. Nutrients, 2023;15(9):2080", "https://pmc.ncbi.nlm.nih.gov/articles/PMC10180699/"),
+  ("Grimes DR, Mahto A. Hydrolyzed Collagen for Skin Aging Meta-Analyses Are Unreliable. Journal of Cosmetic Dermatology, 2026;25(10):e71208", "https://pmc.ncbi.nlm.nih.gov/articles/PMC13618891/"),
+  ("U.S. Food and Drug Administration. Questions and Answers on Dietary Supplements", "https://www.fda.gov/food/information-consumers-using-dietary-supplements/questions-and-answers-dietary-supplements"),
+  ("U.S. Food and Drug Administration. Information for Consumers on Using Dietary Supplements", "https://www.fda.gov/food/dietary-supplements/information-consumers-using-dietary-supplements")]),
+
 ]
 
 # Articles Vita pulled in the review sheet: never built or listed (paths in _src/pulled.json).
