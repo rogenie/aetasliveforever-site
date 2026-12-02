@@ -218,5 +218,16 @@
   "live_verified": false,
   "social_caption": true,
   "note": "On schedule. Review sheet: nothing new to apply. Evron 2020 (PMC7706486, partly verbatim; PDF browser check), Ablon 2025 (PMC12665258, read in full incl. sponsorship), NCCIH fact sheet and clinical digest read. Removed: hormonal side-effect reports in women and Evron funding (summary-only), conflicting sex counts for Zanzottera/Narda, Ablon subgroup percentages, finasteride-mechanism and minoxidil FDA lines (no source opened this run), 'berries', 'weak' inhibitor. Live page not yet in search, so not fetched."
+ },
+ {
+  "date": "2026-12-02",
+  "at": "2026-12-02T06:03:09-08:00",
+  "result": "published",
+  "path": "/skin/collagen-supplements-skin-evidence/",
+  "facts_checked": 34,
+  "removed": 7,
+  "live_verified": false,
+  "social_caption": true,
+  "note": "On schedule. Review sheet: nothing new to apply. Pu 2023 (PMC10180699, partly verbatim), Grimes & Mahto 2026 (PMC13618891), FDA dietary supplement Q&A and consumer pages read. Am J Med 2025 meta-analysis and sponsorship commentary (amjmed.com/ScienceDirect refused), Wiley pages for de Miranda 2021 and Batool 2026 (refused), PMC12968778/PMC13370842 and PubMed 33742704 (browser check) not opened, so not cited. Removed: Am J Med 2025 funding-subgroup finding, Pu duration/source subgroup values and side-effect statement (summary-only), Pu review funding, exact women count (abstract/table mismatch), age-decade claim, 'dermatology practice' affiliation. Live page not yet in search, so not fetched."
  }
 ]
