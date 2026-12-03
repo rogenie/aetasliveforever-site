@@ -4,7 +4,8 @@
 Usage: python3 render_carousel.py spec.json
 spec.json = {"out_dir": "...", "fonts": "<dir with the .ttf files, default: ./fonts>",
              "slides": [ {"headline": "...", "emphasis": ["word", ...], "fact": "...",
-                          "image": "local.png or empty", "source": "optional short source line"}, ... ]}
+                          "image": "local.png or empty (empty = designed text slide, no photo)",
+                          "source": "optional short source line", "kicker": "optional small line above the hook"}, ... ]}
 Slide 1 = hook (full-bleed image, white headline). Last slide = call to action (plum, no image).
 Middle slides = image on top, cream panel with headline + fact.
 Writes slide_01.jpg ... slide_NN.jpg (1080x1350, JPEG).
@@ -102,7 +103,46 @@ def load_img(path):
     return g
 
 
+def has_img(s):
+    return bool(s.get("image")) and os.path.exists(s["image"])
+
+
+def hook_text(s, fd, n):
+    img = Image.new("RGB", (W, H), CREAM)
+    d = ImageDraw.Draw(img)
+    for r in range(4):
+        d.ellipse((W - 560 - r * 70, -380 - r * 70, W + 240 + r * 70, 420 + r * 70), outline=(236, 214, 220), width=4)
+    d.rectangle((0, H - 22, W, H), fill=PLUM)
+    brand(d, fd, (64, 64), PLUM)
+    kick = s.get("kicker") or "What the research shows"
+    d.text((64, 300), kick.upper(), font=font(fd, "inter-latin-600-normal.ttf", 30), fill=ROSE)
+    d.line((64, 352, 184, 352), fill=ROSE, width=5)
+    f = fit(d, s["headline"], fd, "lora-latin-600-normal.ttf", W - 128, 640, 104, 60, 1.1)
+    rich(d, (64, 400), s["headline"], s.get("emphasis", []), f, PLUM, ROSE, W - 128, 1.1)
+    d.text((64, H - 120), "Swipe for the evidence", font=font(fd, "inter-latin-600-normal.ttf", 34), fill=DEEP)
+    return img
+
+
+def middle_text(s, fd, i, n):
+    bg = CREAM if i % 2 else BLUSH
+    img = Image.new("RGB", (W, H), bg)
+    d = ImageDraw.Draw(img)
+    brand(d, fd, (64, 64), PLUM)
+    d.text((64, 170), f"{i:02d}", font=font(fd, "lora-latin-500-italic.ttf", 200), fill=ROSE)
+    d.line((64, 430, 184, 430), fill=ROSE, width=5)
+    hf = fit(d, s["headline"], fd, "lora-latin-600-normal.ttf", W - 128, 330, 80, 48, 1.14)
+    y = rich(d, (64, 470), s["headline"], s.get("emphasis", []), hf, PLUM, ROSE, W - 128, 1.14)
+    ff = fit(d, s.get("fact", ""), fd, "inter-latin-400-normal.ttf", W - 128, H - y - 200, 42, 28, 1.42)
+    plain(d, (64, y + 34), s.get("fact", ""), ff, DEEP, W - 128, 1.42)
+    if s.get("source"):
+        d.text((64, H - 124), "Source: " + s["source"][:72], font=font(fd, "inter-latin-400-normal.ttf", 26), fill=(150, 120, 130))
+    dots(d, i, n, H - 56)
+    return img
+
+
 def hook(s, fd, n):
+    if not has_img(s):
+        return hook_text(s, fd, n)
     img = cover(load_img(s.get("image")), W, H)
     grad = Image.new("L", (1, H))
     for y in range(H):
@@ -121,6 +161,8 @@ def hook(s, fd, n):
 
 
 def middle(s, fd, i, n):
+    if not has_img(s):
+        return middle_text(s, fd, i, n)
     img = Image.new("RGB", (W, H), CREAM)
     ph = int(H * 0.5)
     img.paste(cover(load_img(s.get("image")), W, ph), (0, 0))
