@@ -3,7 +3,8 @@
 
 Usage: python3 render_short.py spec.json
 spec.json = {
-  "out": "out.mp4", "clip": "clip.mp4", "music": "bed.mp3 (optional)",
+  "out": "out.mp4", "clip": "clip.mp4 or empty", "music": "bed.mp3 (optional)",
+  "bg": "cream|blush|plum" and "bg_word": "Hair" (used when clip is empty: free code-drawn motion background),
   "fonts": "<dir with the .ttf files, default ./fonts>",
   "hook_lines": [["TEXT", true_if_rose], ...]   (2-3 lines, shown 0 -> hook_end),
   "hook_end": 2.6,
@@ -72,6 +73,41 @@ def end_png(path, lines, fd):
     img.save(path)
 
 
+BG = {
+    "cream": ((255, 249, 246), (246, 230, 234), (226, 196, 204), (192, 132, 120)),
+    "blush": ((246, 230, 234), (240, 214, 222), (214, 170, 182), (110, 47, 76)),
+    "plum": ((110, 47, 76), (74, 43, 59), (140, 78, 106), (240, 196, 186)),
+}
+
+
+def motion_bg(out, theme, word, fd):
+    """Free code-drawn background: soft gradient, rose-gold arcs, faint pillar word; slow push-in and drift."""
+    a, b, line, ink = BG.get(theme, BG["cream"])
+    BW, BH = 1350, 2400
+    img = Image.new("RGB", (BW, BH), a)
+    d = ImageDraw.Draw(img)
+    for y in range(BH):
+        t = y / BH
+        d.line((0, y, BW, y), fill=tuple(int(a[i] + (b[i] - a[i]) * t) for i in range(3)))
+    for r in range(7):
+        d.ellipse((BW - 900 - r * 90, -700 - r * 90, BW + 500 + r * 90, 700 + r * 90), outline=line, width=4)
+        d.ellipse((-700 - r * 80, BH - 900 - r * 80, 600 + r * 80, BH + 400 + r * 80), outline=line, width=3)
+    if word:
+        f = F(fd, "lora-latin-500-italic.ttf", 300)
+        wl = d.textlength(word, font=f)
+        d.text(((BW - wl) / 2, BH * 0.44), word, font=f, fill=tuple((a[i] * 3 + line[i]) // 4 for i in range(3)))
+    for k in range(60):
+        x = (k * 397) % BW
+        y = (k * 911) % BH
+        d.ellipse((x, y, x + 6, y + 6), fill=line)
+    p = out + ".png"
+    img.save(p)
+    vf = (f"zoompan=z='min(1+0.0009*on,1.22)':x='iw/2-(iw/zoom/2)+on*0.4':y='ih/2-(ih/zoom/2)':"
+          f"d={int(DUR*30)}:s={W}x{H}:fps=30,format=yuv420p")
+    subprocess.run(["ffmpeg", "-y", "-loop", "1", "-i", p, "-vf", vf, "-t", str(DUR), "-c:v", "libx264",
+                    "-preset", "veryfast", "-pix_fmt", "yuv420p", out], check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+
+
 def main():
     spec = json.load(open(sys.argv[1], encoding="utf-8"))
     fd = spec.get("fonts") or os.path.join(os.path.dirname(os.path.abspath(__file__)), "fonts")
@@ -91,7 +127,11 @@ def main():
     end_png(p, spec.get("end_card", []), fd)
     layers.append((p, end_start, DUR))
 
-    cmd = ["ffmpeg", "-y", "-stream_loop", "-1", "-i", spec["clip"]]
+    clip = spec.get("clip") or ""
+    if not clip or not os.path.exists(clip):
+        clip = os.path.join(tmp, "bg.mp4")
+        motion_bg(clip, spec.get("bg", "cream"), spec.get("bg_word", ""), fd)
+    cmd = ["ffmpeg", "-y", "-stream_loop", "-1", "-i", clip]
     for lp, _, _ in layers:
         cmd += ["-loop", "1", "-t", str(DUR), "-i", lp]
     music = spec.get("music")
