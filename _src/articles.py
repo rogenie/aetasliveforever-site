@@ -1939,6 +1939,87 @@ article("/skin/collagen-supplements-skin-evidence/", "/skin/", "Skin",
   ("U.S. Food and Drug Administration. Questions and Answers on Dietary Supplements", "https://www.fda.gov/food/information-consumers-using-dietary-supplements/questions-and-answers-dietary-supplements"),
   ("U.S. Food and Drug Administration. Information for Consumers on Using Dietary Supplements", "https://www.fda.gov/food/dietary-supplements/information-consumers-using-dietary-supplements")]),
 
+article("/hair/vitamin-d-hair-loss/", "/hair/", "Hair",
+ "Vitamin D and Hair Loss in Women: Is There a Link?",
+ "Vitamin D and hair loss: is there a link?",
+ "Low vitamin D shows up often in women with hair loss, but no trial shows supplements regrow hair. What studies found, testing limits and upper limits.",
+ "2026-12-04",
+ "Low vitamin D is one of the most common lab results women with thinning hair hear about. The link is real in studies, but what it means is far less clear than social media suggests.",
+ "Several small studies found lower vitamin D levels in women with shedding or female pattern hair loss than in women without it, but others didn&rsquo;t, and these studies can&rsquo;t show cause. <b>No randomized trial has shown that vitamin D supplements regrow hair in female pattern hair loss or telogen effluvium.</b> Correcting a true deficiency matters for bones and overall health; that&rsquo;s a conversation for your clinician.",
+ "human-obs",
+ [("Best evidence", "Small case-control studies in people with hair loss vs. people without, plus a 2025 systematic review of 17 diet and hair studies"),
+  ("Women included?", "Yes. Most hair-loss studies were mainly or only women, though some alopecia areata studies included more men"),
+  ("Dose or protocol tested", "None for female pattern hair loss or telogen effluvium. The studies measured blood levels; they didn&rsquo;t test supplements"),
+  ("Bottom line", "An association, not proof of cause. Worth checking with your clinician as part of a hair-loss workup, not a proven hair treatment")],
+ """<h2>Why vitamin D comes up in hair loss</h2>
+<p>Vitamin D acts in the body through the <b>vitamin D receptor</b> (VDR), a protein found in many cells, including two key cell types in the hair follicle. A 2017 review by researchers at the Medical University of Lublin (Gerkowicz and colleagues) summarized why researchers got interested:</p>
+<ul>
+<li><b>In mice bred without the receptor,</b> follicles break down at the end of a growth cycle and fail to restart the growth phase.</li>
+<li><b>In people with a rare inherited form of rickets</b> caused by a faulty receptor (type IIA), hair loss begins between 1 and 3 months of age.</li>
+</ul>
+<p><b>These are animal and genetic findings about the receptor, not evidence that ordinary low vitamin D causes hair loss in adult women.</b> They explain the interest; they don&rsquo;t settle the question.</p>
+
+<h2>Is low vitamin D linked to hair loss in women? What the studies found</h2>
+<p>Most of the human evidence comes from case-control studies: researchers measure blood vitamin D (as 25-hydroxyvitamin D, or 25(OH)D) in people with hair loss and compare them with people without it. The 2017 review gathered these for the two types of hair loss most common in women: <a href="/hair/female-hair-loss-causes/">female pattern hair loss</a> (gradual thinning at the part) and <a href="/hair/telogen-effluvium/">telogen effluvium</a> (sudden, diffuse shedding).</p>
+<table>
+<tr><th>Study (as summarized in the 2017 review)</th><th>Who</th><th>Finding</th></tr>
+<tr><td>Rasheed and colleagues</td><td>Women with hair loss (42 with telogen effluvium, 38 with female pattern hair loss) and 40 people without hair loss</td><td>Lower vitamin D in both hair-loss groups; the lowest levels were in the most severe hair loss</td></tr>
+<tr><td>Moneib and colleagues, 2014</td><td>60 with female pattern hair loss, 60 without</td><td>Lower vitamin D in the hair-loss group; 96.6% of them were deficient or insufficient</td></tr>
+<tr><td>Banihashemi and colleagues, 2016</td><td>45 with female pattern hair loss, 45 without</td><td>Lower vitamin D in the hair-loss group, but no link with how severe or long-lasting the hair loss was</td></tr>
+<tr><td>Karadag and colleagues, 2011</td><td>63 with telogen effluvium, 50 without</td><td><b>Higher</b> vitamin D in the hair-loss group</td></tr>
+</table>
+<p>All of these studies were small, and the participants&rsquo; average ages were mostly in the mid-20s to about 30, younger than many ÆTAS readers. The review&rsquo;s authors noted that the studies used different criteria, were collected in different seasons, and that <b>low vitamin D could be a result of illness rather than a cause of hair loss.</b></p>
+
+<h3>A closer look at one study</h3>
+<p>A 2020 study from Turkey (Tamer and colleagues, <i>Advances in Dermatology and Allergology</i>) reviewed records of 54 patients with diffuse hair loss (47 women) and 55 people without hair loss (47 women), average age about 24. It excluded women with female pattern hair loss, menopause or pregnancy.</p>
+<ul>
+<li>Average vitamin D was lower in the hair-loss group: 14.0 vs. 17.0 ng/mL.</li>
+<li>But low vitamin D was common in <b>both</b> groups: 79.6% of patients and 70.9% of the comparison group, a difference that wasn&rsquo;t statistically significant.</li>
+<li>Ferritin (stored iron) was also lower in the hair-loss group. See <a href="/hair/iron-ferritin-hair-loss/">iron, ferritin and hair loss</a>.</li>
+</ul>
+<p>The authors concluded that vitamin D and iron status should be checked in people with diffuse hair loss. That&rsquo;s their recommendation for evaluation, not a trial result showing that treatment helps hair.</p>
+
+<h2>Do vitamin D supplements help hair loss?</h2>
+<p>This is the question that matters most, and the answer is that <b>nobody has tested it properly in women with thinning or shedding hair.</b></p>
+<ul>
+<li>The 2017 review stated there were no studies of oral or topical vitamin D in female pattern hair loss, and that supplementation data in telogen effluvium were lacking.</li>
+<li>A 2025 systematic review in <i>Nutrition and Health</i> (Gomes and colleagues; searches run March to June 2024) included 17 studies on diet and hair, with participants 97% women. Vitamin D was the most studied nutrient, in five studies, <b>but all five were observational</b> and none tested a vitamin D supplement.</li>
+<li>Four of those five studied alopecia areata (an autoimmune, patchy hair loss) and one studied early pattern hair loss in men. None studied female pattern hair loss or telogen effluvium.</li>
+<li>In the largest, a US cohort of 55,929 women aged 30 to 55 followed for 12 years, the review reported no association between vitamin D and developing alopecia areata.</li>
+</ul>
+<p>The 2025 authors themselves noted that most studies were cross-sectional, which can&rsquo;t show cause and effect, and called for more research.</p>
+
+<h2>Should you get your vitamin D tested for hair loss?</h2>
+<p>That&rsquo;s a decision for you and your clinician, and a few official points help frame it.</p>
+<p><b>Routine screening isn&rsquo;t recommended either way.</b> In April 2021 the US Preventive Services Task Force concluded that evidence is insufficient to weigh the benefits and harms of screening adults who have no signs or symptoms of deficiency (it gave an &ldquo;I&rdquo; statement). It noted there&rsquo;s no consensus on the blood level that defines deficiency.</p>
+<p><b>Lab results vary.</b> Both the Task Force and the NIH Office of Dietary Supplements (ODS) say 25(OH)D is hard to measure accurately, and ODS notes a result can come out falsely low or high depending on the test or lab.</p>
+<p>For reference, ODS summarizes these levels from an Institute of Medicine committee:</p>
+<table>
+<tr><th>Blood 25(OH)D</th><th>What ODS says</th></tr>
+<tr><td>Below 12 ng/mL (30 nmol/L)</td><td>Associated with deficiency</td></tr>
+<tr><td>12&ndash;20 ng/mL (30&ndash;50 nmol/L)</td><td>Generally considered inadequate for bone and overall health</td></tr>
+<tr><td>20 ng/mL (50 nmol/L) or higher</td><td>Generally considered adequate for bone and overall health</td></tr>
+<tr><td>Above 50 ng/mL (125 nmol/L)</td><td>Emerging evidence of potential harm, especially above 60 ng/mL (150 nmol/L)</td></tr>
+</table>
+<p>Because hair loss has many possible causes, clinicians often look at several things together, including <a href="/hair/thyroid-hair-loss/">thyroid</a>, iron and hormones. Our guide to <a href="/hair/hair-thinning-perimenopause/">hair thinning in perimenopause</a> covers the midlife picture.</p>
+
+<h2>Vitamin D safety: upper limits and interactions</h2>
+<p>ODS lists the Recommended Dietary Allowance for adults 19 to 70 as 600 IU (15 mcg) a day, and the Tolerable Upper Intake Level for adults as 4,000 IU (100 mcg) a day. <b>More is not better:</b> ODS says toxicity, which is much more likely from supplements than from sun, can raise blood calcium and damage the heart, blood vessels and kidneys. Talk to your clinician before taking vitamin D, especially at higher amounts.</p>
+<p>ODS also names medicines that can interact with vitamin D, including prednisone, orlistat, cholestyramine, phenobarbital and phenytoin. Don&rsquo;t change any medication on your own.</p>
+
+<h2>The honest bottom line</h2>
+<ul class="ticks">
+<li><b>The link is an association.</b> Several small studies found lower vitamin D in women with hair loss; one found the opposite; low levels were common in women without hair loss too.</li>
+<li><b>No trial shows vitamin D regrows hair</b> in female pattern hair loss or telogen effluvium.</li>
+<li><b>Deficiency still matters</b> for bones and overall health. If your clinician finds one, the reasons to address it are about those, not proven hair regrowth.</li>
+<li><b>Questions to ask your clinician:</b> Could a lab check help find a cause of my hair loss? Which other tests make sense? If my level is low, what&rsquo;s the plan and when should we recheck?</li>
+</ul>
+<p>Treatments with stronger trial evidence for female pattern hair loss include <a href="/hair/minoxidil-for-women/">minoxidil</a>. More in <a href="/hair/">Hair</a>.</p>""",
+ [("Gerkowicz A, Chyl-Surdacka K, Krasowska D, Chodorowska G. The Role of Vitamin D in Non-Scarring Alopecia. 2017 (doi:10.3390/ijms18122653)", "https://pmc.ncbi.nlm.nih.gov/articles/PMC5751255/"),
+  ("Tamer F, Yuksel ME, Karabag Y. Serum ferritin and vitamin D levels should be evaluated in patients with diffuse hair loss prior to treatment. Advances in Dermatology and Allergology, 2020;37(3):407&ndash;411", "https://pmc.ncbi.nlm.nih.gov/articles/PMC7394174/"),
+  ("Gomes N, et al. Assessing the relationship between dietary factors and hair health: A systematic review. Nutrition and Health, 2025;32(4):1231&ndash;1242", "https://pmc.ncbi.nlm.nih.gov/articles/PMC13338483/"),
+  ("NIH Office of Dietary Supplements. Vitamin D: Fact Sheet for Health Professionals", "https://ods.od.nih.gov/factsheets/VitaminD-HealthProfessional/"),
+  ("US Preventive Services Task Force. Vitamin D Deficiency in Adults: Screening (April 2021)", "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/vitamin-d-deficiency-screening")]),
 ]
 
 # Articles Vita pulled in the review sheet: never built or listed (paths in _src/pulled.json).

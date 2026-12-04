@@ -332,7 +332,7 @@
    "hub": "hair",
    "path": "/hair/vitamin-d-hair-loss/",
    "title": "Vitamin D and hair loss: is there a link?",
-   "status": "todo",
+   "status": "published",
    "kind": "evergreen",
    "brief": {
     "angle": "Observational studies linking low vitamin D with hair loss types, what trials of supplementation show (or don't), NIH ODS on testing and upper limits. Correlation vs causation stated plainly.",
@@ -340,7 +340,8 @@
      "/hair/",
      "/hair/female-hair-loss-causes/"
     ]
-   }
+   },
+   "url": "https://aetasliveforever.com/hair/vitamin-d-hair-loss/"
   },
   {
    "date": "2026-12-07",
