@@ -229,5 +229,16 @@
   "live_verified": false,
   "social_caption": true,
   "note": "On schedule. Review sheet: nothing new to apply. Pu 2023 (PMC10180699, partly verbatim), Grimes & Mahto 2026 (PMC13618891), FDA dietary supplement Q&A and consumer pages read. Am J Med 2025 meta-analysis and sponsorship commentary (amjmed.com/ScienceDirect refused), Wiley pages for de Miranda 2021 and Batool 2026 (refused), PMC12968778/PMC13370842 and PubMed 33742704 (browser check) not opened, so not cited. Removed: Am J Med 2025 funding-subgroup finding, Pu duration/source subgroup values and side-effect statement (summary-only), Pu review funding, exact women count (abstract/table mismatch), age-decade claim, 'dermatology practice' affiliation. Live page not yet in search, so not fetched."
+ },
+ {
+  "date": "2026-12-04",
+  "at": "2026-12-04T06:35:00-08:00",
+  "result": "published",
+  "path": "/hair/vitamin-d-hair-loss/",
+  "facts_checked": 62,
+  "removed": 6,
+  "live_verified": false,
+  "social_caption": true,
+  "note": "On schedule. Review sheet: nothing new to apply. Gerkowicz 2017 review (PMC5751255), Tamer 2020 (PMC7394174), Gomes 2025 systematic review (PMC13338483), NIH ODS vitamin D HP fact sheet and USPSTF 2021 screening statement read. PMC12854560 (alopecia areata meta-analysis) fetch failed, so not cited. Removed: that meta-analysis, Rasheed study year (2012/2013 conflict in review), Gerkowicz journal name (not on page), calcipotriol alopecia areata figures, ODS review date (summary-only), Gomes co-author order. Live page not yet in search, so not fetched."
  }
 ]
