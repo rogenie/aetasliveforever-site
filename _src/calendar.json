@@ -360,13 +360,23 @@
   },
   {
    "date": "2026-12-09",
-   "hub": "meal-plans",
-   "path": "/meal-plans/protein-needs-women-over-40/",
-   "title": "Protein for women over 40: how much, from official sources",
+   "hub": "news",
+   "path": "/news/vaginal-laser-menopause-cochrane-review/",
+   "title": "Vaginal lasers for menopause: what a 28-trial review found",
    "status": "todo",
-   "kind": "evergreen",
+   "kind": "news",
    "brief": {
-    "angle": "RDA 0.8 g/kg (official), research arguing higher needs for older adults, sarcopenia basics, food examples with numbers from USDA FoodData Central, kidney disease caveat."
+    "study": "Vaginal energy-based devices for genitourinary syndrome of menopause (Damkjaer et al.), Cochrane Database of Systematic Reviews 2026, Issue 12, published Dec 4, 2026, DOI 10.1002/14651858.CD014743.pub2",
+    "source": "https://www.cochrane.org/evidence/CD014743_do-vaginal-energy-based-devices-help-relieve-symptoms-affecting-vagina-and-bladder-after-menopause",
+    "evidence": "review",
+    "who": "28 randomized trials, 1,306 women with genitourinary syndrome of menopause (25 trials gave data); follow-up mostly 3 to 6 months; no trials of surgical menopause",
+    "finding": "Compared with sham, CO2 laser and radiofrequency devices probably make little or no difference to dryness, pain during sex, irritation or urinary symptoms (moderate certainty for several outcomes); satisfaction was higher; comparisons with vaginal estrogen or moisturisers are very uncertain.",
+    "angle": "What GSM is and how common it is around and after menopause; what the review compared (sham, lubricants/moisturisers, topical estrogen) and the certainty of each result; why satisfaction can rise without symptom change (expectations, unblinding); harms reporting was thin and short-term, so rare or long-term harms are unknown. Also find: Cochrane news release (Dec 4, 2026), EurekAlert release 1153843, the 2023 earlier version of the review, and any FDA statement on energy-based devices for vaginal 'rejuvenation' (search fda.gov). Never name clinics, prices or device brands; options are questions for a board-certified clinician. Links the Procedures section as the first evidence piece on an in-office procedure.",
+    "links": [
+     "/news/menopause-physiological-cliff-study/",
+     "/hair/hair-thinning-perimenopause/",
+     "/foundations/deep-sleep-after-35/"
+    ]
    }
   },
   {
@@ -497,6 +507,39 @@
    "kind": "evergreen",
    "brief": {
     "angle": "Compare forms: what human trials tested each for (sleep, cognition), doses tested, NIH ODS upper limit for supplemental magnesium, who should check with a doctor (kidney disease, medications)."
+   }
+  },
+  {
+   "date": "2027-01-04",
+   "hub": "hair",
+   "path": "/hair/hair-shedding-weight-loss-glp1/",
+   "title": "Hair shedding after weight loss and GLP-1 drugs",
+   "status": "todo",
+   "kind": "evergreen",
+   "brief": {
+    "angle": "Telogen effluvium after rapid weight loss or bariatric surgery; what's reported for semaglutide/tirzepatide (FDA labels, trial adverse-event tables, any pharmacovigilance studies); typical timing and recovery; protein, iron and other labs to discuss. Never tell anyone to stop or change a medication. Link /hair/telogen-effluvium/ and /hair/iron-ferritin-hair-loss/."
+   }
+  },
+  {
+   "date": "2027-01-06",
+   "hub": "meal-plans",
+   "path": "/meal-plans/protein-needs-women-over-40/",
+   "title": "Protein for women over 40: how much, from official sources",
+   "status": "todo",
+   "kind": "evergreen",
+   "brief": {
+    "angle": "RDA 0.8 g/kg (official), research arguing higher needs for older adults, sarcopenia basics, food examples with numbers from USDA FoodData Central, kidney disease caveat."
+   }
+  },
+  {
+   "date": "2027-01-08",
+   "hub": "hair",
+   "path": "/hair/hair-loss-lab-tests/",
+   "title": "Lab tests for hair loss: what to ask your doctor",
+   "status": "todo",
+   "kind": "evergreen",
+   "brief": {
+    "angle": "Which tests guidelines and reviews mention for women with hair loss (ferritin/iron, thyroid, vitamin D, CBC, androgens when PCOS is suspected), what each can and can't tell you, the biotin lab-interference warning (FDA). Questions for a clinician, no diagnosis advice. Link /hair/iron-ferritin-hair-loss/, /hair/thyroid-hair-loss/ and /hair/biotin-for-hair/."
    }
   }
  ]
