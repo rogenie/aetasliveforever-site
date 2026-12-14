@@ -2020,6 +2020,130 @@ article("/hair/vitamin-d-hair-loss/", "/hair/", "Hair",
   ("Gomes N, et al. Assessing the relationship between dietary factors and hair health: A systematic review. Nutrition and Health, 2025;32(4):1231&ndash;1242", "https://pmc.ncbi.nlm.nih.gov/articles/PMC13338483/"),
   ("NIH Office of Dietary Supplements. Vitamin D: Fact Sheet for Health Professionals", "https://ods.od.nih.gov/factsheets/VitaminD-HealthProfessional/"),
   ("US Preventive Services Task Force. Vitamin D Deficiency in Adults: Screening (April 2021)", "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/vitamin-d-deficiency-screening")]),
+article("/hair/peppermint-oil-hair/", "/hair/", "Hair",
+ "Peppermint Oil for Hair Growth: Mice, Not Women",
+ "Peppermint oil for hair growth: mice, not women",
+ "The peppermint oil hair growth claim rests on one 2014 study in male mice. No human trial has tested it. What the study found and what's known on safety.",
+ "2026-12-14",
+ "Peppermint oil is all over hair-growth videos, usually with the line that it &ldquo;beat minoxidil.&rdquo; That claim comes from a single study, and the study was in mice.",
+ "<b>The only study behind the peppermint oil hair growth claim was done in male mice, not people.</b> A 2014 experiment found that shaved mice treated with diluted peppermint oil regrew fur faster than mice given minoxidil, saline or jojoba oil. A 2024 review found that no study has tested peppermint oil for hair growth in humans, so there&rsquo;s no evidence it helps women&rsquo;s thinning hair.",
+ "animal",
+ [("Best evidence", "One 4-week study in male mice (Oh and colleagues, 2014). No human trials"),
+  ("Women included?", "No. No people were studied at all; the animals were male mice"),
+  ("What was tested", "3% peppermint oil diluted in jojoba oil, applied to shaved mouse skin once a day, 6 days a week, for 4 weeks"),
+  ("Bottom line", "Interesting mouse result, untested in humans. Peppermint oil on skin can cause rashes and irritation")],
+ """<h2>Where the peppermint oil hair growth claim comes from</h2>
+<p>Almost every article and video about peppermint oil for hair points back to one paper: Oh, Park and Kim, &ldquo;Peppermint Oil Promotes Hair Growth without Toxic Signs,&rdquo; published in the journal <i>Toxicological Research</i> in December 2014.</p>
+<p><b>It was an animal study.</b> No people took part, and none of the animals were female. That matters before any of the numbers do.</p>
+
+<h2>What the mouse study did</h2>
+<ul>
+<li><b>Who:</b> male C57BL/6 mice, a standard lab strain. Their backs were shaved at six weeks old.</li>
+<li><b>Design:</b> four groups, five mice each for the hair-growth scoring. Each group got one treatment on the shaved skin: saline (salt water), jojoba oil, 3% minoxidil, or 3% peppermint oil diluted in jojoba oil.</li>
+<li><b>How long:</b> 100 microliters once a day, six days a week, for four weeks.</li>
+<li><b>What was measured:</b> how much of the shaved area regrew fur (scored from photos), skin thickness, the number and depth of hair follicles under the microscope, and two markers linked to the hair growth phase (an enzyme called ALP and a growth factor called IGF-1). Body weight and food intake were tracked as rough safety signs.</li>
+</ul>
+<p>This describes what the researchers tested. <b>It isn&rsquo;t a recipe, and the 3% mixture used on mice tells you nothing about what&rsquo;s safe or useful on a human scalp.</b></p>
+
+<h2>What it found</h2>
+<p>By week 4, the peppermint oil group had the most regrowth. The paper scored hair growth at about 92% for peppermint oil versus about 55% for minoxidil.</p>
+<table>
+<tr><th>Measure at week 4</th><th>Peppermint oil compared with saline</th></tr>
+<tr><td>Skin (dermal) thickness</td><td>120% greater</td></tr>
+<tr><td>Number of hair follicles</td><td>740% more</td></tr>
+<tr><td>Follicle depth</td><td>236% greater</td></tr>
+<tr><td>ALP enzyme activity</td><td>192% greater</td></tr>
+<tr><td>IGF-1 expression</td><td>89% greater</td></tr>
+</table>
+<p>The authors reported that the follicles in the peppermint oil and minoxidil groups had moved into the active growth phase (anagen). They suggested peppermint oil might work by supporting blood vessels around the base of the follicle, and that it could be an alternative treatment for human hair loss.</p>
+<p>That last step is a hypothesis, not a finding. <b>The study never tested anything in people.</b></p>
+
+<h3>What &ldquo;without toxic signs&rdquo; means here</h3>
+<p>The title says peppermint oil worked &ldquo;without toxic signs.&rdquo; In the paper, that rests on body weight gain and food efficiency, which didn&rsquo;t differ meaningfully between the groups over four weeks. It isn&rsquo;t a safety study of peppermint oil on human skin.</p>
+
+<h2>Does peppermint oil work for hair growth in women?</h2>
+<p>Nobody knows, because it hasn&rsquo;t been tested. A 2024 review of natural treatments for pattern hair loss (Bin Rubaian and colleagues, <i>Clinical, Cosmetic and Investigational Dermatology</i>) covered rosemary, pumpkin seed oil, peppermint and others. For peppermint, the only study it could describe was the 2014 mouse experiment, and it noted that no human studies have evaluated peppermint oil for hair growth or pattern hair loss.</p>
+<p>Why the mouse result doesn&rsquo;t carry over:</p>
+<ul class="ticks">
+<li><b>Mouse fur isn&rsquo;t a thinning human scalp.</b> The mice had healthy follicles in a shaved patch. <a href="/hair/female-hair-loss-causes/">Female pattern hair loss</a> involves follicles that shrink over years.</li>
+<li><b>Only males were studied,</b> over four weeks, with five animals per group for the main score.</li>
+<li><b>The comparison doesn&rsquo;t translate.</b> Beating minoxidil on shaved mouse skin says nothing about how peppermint compares with <a href="/hair/minoxidil-for-women/">minoxidil in women</a>, where minoxidil has been tested in randomized human trials.</li>
+</ul>
+<p>Compare <a href="/hair/rosemary-oil-hair-growth/">rosemary oil</a>, which has at least one human trial (in men). Peppermint doesn&rsquo;t have even that.</p>
+
+<h2>Is peppermint oil safe on your scalp?</h2>
+<p>The NIH&rsquo;s National Center for Complementary and Integrative Health (NCCIH) says peppermint oil appears safe in the amounts commonly used by mouth or on the skin, but <b>side effects on the skin can include rashes and irritation.</b> NCCIH also says it shouldn&rsquo;t be applied to the face of infants or young children, because inhaling the menthol can cause serious side effects. Little is known about medicinal amounts during pregnancy.</p>
+<p>If you have shedding or thinning and are considering any scalp product, that&rsquo;s worth raising with a clinician first, especially if your skin is sensitive.</p>
+
+<h2>The honest bottom line</h2>
+<ul class="ticks">
+<li><b>The evidence is one study in male mice.</b> No human trial has tested peppermint oil for hair growth.</li>
+<li><b>The famous &ldquo;better than minoxidil&rdquo; result</b> was on shaved mouse skin over four weeks.</li>
+<li><b>Skin irritation and rashes are possible,</b> according to NCCIH.</li>
+<li><b>Hair loss usually has a cause worth finding.</b> Iron, thyroid, hormones and stress-related shedding (<a href="/hair/telogen-effluvium/">telogen effluvium</a>) are common ones. Questions to ask your clinician: What type of hair loss do I have? Which tests make sense? Which treatments have been tested in women like me?</li>
+</ul>
+<p>More evidence checks on popular remedies, including <a href="/hair/caffeine-shampoo-hair-loss/">caffeine shampoo</a>, are in <a href="/hair/">Hair</a>.</p>""",
+ [("Oh JY, Park MA, Kim YC. Peppermint Oil Promotes Hair Growth without Toxic Signs. Toxicological Research, 2014;30(4):297&ndash;304 (doi:10.5487/TR.2014.30.4.297)", "https://pmc.ncbi.nlm.nih.gov/articles/PMC4289931/"),
+  ("Bin Rubaian NF, Alzamami HFA, Amir BA. An Overview of Commonly Used Natural Alternatives for the Treatment of Androgenetic Alopecia, with Special Emphasis on Rosemary Oil. Clinical, Cosmetic and Investigational Dermatology, 2024;17:2495&ndash;2503", "https://pmc.ncbi.nlm.nih.gov/articles/PMC11549889/"),
+  ("NIH National Center for Complementary and Integrative Health. Peppermint Oil: Usefulness and Safety (updated May 2025)", "https://www.nccih.nih.gov/health/peppermint-oil")]),
+article("/news/vaginal-laser-menopause-cochrane-review/", "/news/", "Latest Research",
+ "Vaginal Lasers for Menopause: What a 28-Trial Review Found",
+ "Vaginal lasers for menopause: what a 28-trial review found",
+ "A Cochrane review of 28 trials and 1,306 women found vaginal laser and radiofrequency treatments probably do little for menopause symptoms versus sham.",
+ "2026-12-14",
+ "Vaginal laser and radiofrequency treatments have been marketed for years as a fix for dryness and painful sex after menopause. A major review published December 4, 2026, looked at every randomized trial it could find.",
+ "Across 28 randomized trials with 1,306 women, <b>vaginal energy-based devices probably make little or no difference to dryness, pain during sex, irritation or bladder symptoms compared with a sham (fake) treatment.</b> Women who got the real treatment were probably more satisfied, for reasons that aren&rsquo;t clear. How the devices compare with vaginal estrogen or moisturizers is very uncertain.",
+ "review",
+ [("Study type", "Cochrane systematic review of randomized controlled trials"),
+  ("Who", "28 trials, 1,306 women with vaginal or urinary symptoms after menopause or during hormone therapy for breast cancer; 25 trials gave usable results"),
+  ("Published", "Cochrane Database of Systematic Reviews, December 4, 2026; evidence current to December 2025"),
+  ("Treatment tested", "Laser or radiofrequency energy delivered through a vaginal probe, typically three sessions four to six weeks apart"),
+  ("Bottom line", "Probably no real symptom benefit over sham; comparisons with standard treatments and long-term safety are uncertain")],
+ """<h2>What the vaginal laser review found</h2>
+<p>The review, led by Mathias Weis Damkj&aelig;r of Cochrane Denmark, pooled randomized trials of vaginal energy-based devices for <b>genitourinary syndrome of menopause</b> (GSM). That&rsquo;s the medical name for the cluster of vaginal dryness, itching and painful sex, often with urinary symptoms, that is common after menopause.</p>
+<p>Compared with a sham device, the authors found the real treatments:</p>
+<ul>
+<li><b>Probably make little or no difference</b> to vaginal dryness, pain during sex, irritation or discomfort, or bladder symptoms (moderate certainty for several of these).</li>
+<li><b>Had mixed results for sexual function,</b> with the most reliable studies showing no clear improvement (low to very low certainty).</li>
+<li><b>Probably increase satisfaction with treatment,</b> even without clear symptom change. The authors say it&rsquo;s unclear whether that reflects real benefit, expectations, women guessing which group they were in, or something else.</li>
+</ul>
+<p>Against standard options, the picture was murkier. The trials comparing devices with vaginal estrogen were small with mixed results, and four trials compared them with vaginal moisturizers. <b>The evidence for both comparisons was very uncertain.</b></p>
+<p>The review also found no strong evidence that devices marketed as technically different work differently from one another.</p>
+<p>In Cochrane&rsquo;s news release, the lead author said the team didn&rsquo;t find strong signals that the treatments work, and the senior author, Jeppe Bennekou Schroll, said the treatments&rsquo; promise has been hyped.</p>
+
+<h2>Who was studied</h2>
+<ul>
+<li><b>28 randomized trials, 1,306 women,</b> from 12 countries including the US, Australia, Brazil, Israel, Italy, Spain, Thailand and Turkey.</li>
+<li>Women had bothersome vaginal or urinary symptoms linked to menopause or to hormone therapy for breast cancer. Four trials included only breast cancer survivors.</li>
+<li><b>No trial included women whose menopause came from surgical removal of the ovaries,</b> so the results don&rsquo;t speak to that group.</li>
+<li>Treatments were laser or radiofrequency energy delivered through a vaginal probe, usually three sessions four to six weeks apart, often followed by yearly maintenance.</li>
+</ul>
+
+<h2>Limits of the review</h2>
+<ul>
+<li><b>Follow-up was often short,</b> so long-term benefits and harms are unknown.</li>
+<li><b>Many trials were small,</b> measured symptoms in different ways, and found it hard to keep women and staff unaware of who got the real treatment.</li>
+<li><b>Safety data were thin.</b> Most trials reported no or only mild side effects, but the authors say the evidence can&rsquo;t support firm conclusions about uncommon or long-term harms.</li>
+<li>The review received no external funding.</li>
+</ul>
+
+<h2>What the FDA has said about vaginal laser treatments</h2>
+<p>The FDA has warned women and clinicians about energy-based devices used for vaginal &ldquo;rejuvenation.&rdquo; The agency says there isn&rsquo;t adequate evidence to support that use, and that it hasn&rsquo;t evaluated or confirmed the devices&rsquo; safety and effectiveness for it. Laser and energy-based devices are cleared or approved for other uses, such as destroying abnormal or precancerous cervical or vaginal tissue and genital warts. <b>The FDA has received reports of vaginal burns, scarring, pain during sex and ongoing pain.</b></p>
+
+<h2>What this means for you</h2>
+<p>GSM symptoms are common and can affect quality of life and sex, so they&rsquo;re worth bringing up, not putting up with. Cochrane notes that the usual treatments are vaginal moisturizers and hormone therapy, either estrogen applied in the vagina or whole-body forms such as a pill, patch or gel. Which option fits depends on your health history, including any history of breast cancer, so that&rsquo;s a decision to make with your clinician.</p>
+<p><b>The best evidence now says vaginal laser and radiofrequency treatments probably don&rsquo;t relieve symptoms better than a sham.</b> If you&rsquo;re offered one, questions worth asking:</p>
+<ul class="ticks">
+<li>What results did randomized, sham-controlled trials show for my symptoms?</li>
+<li>Is this device FDA-cleared for this use, or is it being used for another purpose?</li>
+<li>What are the risks, and what happens if I have a side effect?</li>
+<li>How does this compare with moisturizers or vaginal estrogen for someone with my history?</li>
+</ul>
+<p>Talk to a board-certified gynecologist or urogynecologist about whether any treatment is right for you.</p>
+<p>Menopause brings changes far beyond symptoms you can feel. See <a href="/news/menopause-physiological-cliff-study/">the study of a million women that found an abrupt shift at the final period</a>, plus our guides to <a href="/hair/hair-thinning-perimenopause/">hair thinning in perimenopause</a> and <a href="/foundations/deep-sleep-after-35/">deep sleep after 35</a>. For other in-office treatments, see <a href="/procedures/">Procedures</a>.</p>""",
+ [("Damkjaer MW, Jespersen C, Leth L&oslash;kkegaard EC, Graae E, Salazar J, Schroll JB. Vaginal energy-based devices for genitourinary syndrome of menopause. Cochrane Database of Systematic Reviews 2026, Issue 12, CD014743.pub2 (plain language summary)", "https://www.cochrane.org/evidence/CD014743_do-vaginal-energy-based-devices-help-relieve-symptoms-affecting-vagina-and-bladder-after-menopause"),
+  ("Cochrane news release: Vaginal laser devices for menopause symptoms show no clear benefit (December 4, 2026)", "https://www.cochrane.org/about-us/news/vaginal-laser-devices-menopause-symptoms-show-no-clear-benefit"),
+  ("US Food and Drug Administration. Statement on efforts to safeguard women&rsquo;s health from deceptive health claims and significant risks related to devices marketed for &ldquo;vaginal rejuvenation&rdquo;", "https://www.fda.gov/newsevents/newsroom/pressannouncements/ucm615130.htm")]),
 ]
 
 # Articles Vita pulled in the review sheet: never built or listed (paths in _src/pulled.json).

@@ -344,11 +344,11 @@
    "url": "https://aetasliveforever.com/hair/vitamin-d-hair-loss/"
   },
   {
-   "date": "2026-12-07",
+   "date": "2026-12-14",
    "hub": "hair",
    "path": "/hair/peppermint-oil-hair/",
    "title": "Peppermint oil for hair growth: mice, not women",
-   "status": "todo",
+   "status": "published",
    "kind": "evergreen",
    "brief": {
     "angle": "The 2014 mouse study (Oh et al.) behind the claims, absence of human trials, irritation risk of essential oils. Clear bottom line.",
@@ -356,14 +356,16 @@
      "/hair/",
      "/hair/female-hair-loss-causes/"
     ]
-   }
+   },
+   "url": "https://aetasliveforever.com/hair/peppermint-oil-hair/",
+   "note": "Catch-up: originally due 2026-12-07; published 2026-12-14 (missed runs)."
   },
   {
-   "date": "2026-12-09",
+   "date": "2026-12-14",
    "hub": "news",
    "path": "/news/vaginal-laser-menopause-cochrane-review/",
    "title": "Vaginal lasers for menopause: what a 28-trial review found",
-   "status": "todo",
+   "status": "published",
    "kind": "news",
    "brief": {
     "study": "Vaginal energy-based devices for genitourinary syndrome of menopause (Damkjaer et al.), Cochrane Database of Systematic Reviews 2026, Issue 12, published Dec 4, 2026, DOI 10.1002/14651858.CD014743.pub2",
@@ -377,10 +379,12 @@
      "/hair/hair-thinning-perimenopause/",
      "/foundations/deep-sleep-after-35/"
     ]
-   }
+   },
+   "url": "https://aetasliveforever.com/news/vaginal-laser-menopause-cochrane-review/",
+   "note": "Catch-up: originally due 2026-12-09; published 2026-12-14 (missed runs)."
   },
   {
-   "date": "2026-12-11",
+   "date": "2026-12-16",
    "hub": "hair",
    "path": "/hair/caffeine-shampoo-hair-loss/",
    "title": "Caffeine shampoo and hair loss: lab results vs real scalps",
@@ -392,10 +396,11 @@
      "/hair/",
      "/hair/female-hair-loss-causes/"
     ]
-   }
+   },
+   "note": "Moved from 2026-12-11 on 2026-12-14: more than 2 items were due (2-per-run cap); later items pushed back two slots."
   },
   {
-   "date": "2026-12-14",
+   "date": "2026-12-18",
    "hub": "hair",
    "path": "/hair/collagen-for-hair/",
    "title": "Collagen supplements for hair: is there any evidence?",
@@ -407,10 +412,11 @@
      "/hair/",
      "/hair/female-hair-loss-causes/"
     ]
-   }
+   },
+   "note": "Moved from 2026-12-14 on 2026-12-14: more than 2 items were due (2-per-run cap); later items pushed back two slots."
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "hub": "hair",
    "path": "/hair/zinc-hair-loss/",
    "title": "Zinc and hair loss: deficiency, testing and too much zinc",
@@ -425,7 +431,7 @@
    }
   },
   {
-   "date": "2026-12-18",
+   "date": "2026-12-23",
    "hub": "procedures",
    "path": "/procedures/microneedling-skin-over-40/",
    "title": "Microneedling for skin over 40: what studies show",
@@ -436,7 +442,7 @@
    }
   },
   {
-   "date": "2026-12-21",
+   "date": "2026-12-25",
    "hub": "hair",
    "path": "/hair/onion-juice-hair/",
    "title": "Onion juice for hair: the small study behind the trend",
@@ -451,7 +457,7 @@
    }
   },
   {
-   "date": "2026-12-23",
+   "date": "2026-12-28",
    "hub": "hair",
    "path": "/hair/omega-3-hair-women/",
    "title": "Omega-3 for hair: what the trials found",
@@ -466,7 +472,7 @@
    }
   },
   {
-   "date": "2026-12-25",
+   "date": "2026-12-30",
    "hub": "health-trackers",
    "path": "/health-trackers/sleep-tracker-accuracy/",
    "title": "Sleep trackers: how accurate are they for deep sleep?",
@@ -477,7 +483,7 @@
    }
   },
   {
-   "date": "2026-12-28",
+   "date": "2027-01-01",
    "hub": "supplements",
    "path": "/supplements/fisetin-senolytics-evidence/",
    "title": "Fisetin and senolytics: where the human evidence stands",
@@ -488,7 +494,7 @@
    }
   },
   {
-   "date": "2026-12-30",
+   "date": "2027-01-04",
    "hub": "skin",
    "path": "/skin/facial-lymphatic-drainage-evidence/",
    "title": "Facial lymphatic drainage: does it work for puffiness and aging?",
@@ -499,7 +505,7 @@
    }
   },
   {
-   "date": "2027-01-01",
+   "date": "2027-01-06",
    "hub": "supplements",
    "path": "/supplements/magnesium-glycinate-vs-threonate/",
    "title": "Magnesium glycinate vs. L-threonate: what the evidence shows",
@@ -510,7 +516,7 @@
    }
   },
   {
-   "date": "2027-01-04",
+   "date": "2027-01-08",
    "hub": "hair",
    "path": "/hair/hair-shedding-weight-loss-glp1/",
    "title": "Hair shedding after weight loss and GLP-1 drugs",
@@ -521,7 +527,7 @@
    }
   },
   {
-   "date": "2027-01-06",
+   "date": "2027-01-11",
    "hub": "meal-plans",
    "path": "/meal-plans/protein-needs-women-over-40/",
    "title": "Protein for women over 40: how much, from official sources",
@@ -532,7 +538,7 @@
    }
   },
   {
-   "date": "2027-01-08",
+   "date": "2027-01-13",
    "hub": "hair",
    "path": "/hair/hair-loss-lab-tests/",
    "title": "Lab tests for hair loss: what to ask your doctor",
