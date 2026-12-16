@@ -240,5 +240,27 @@
   "live_verified": false,
   "social_caption": true,
   "note": "On schedule. Review sheet: nothing new to apply. Gerkowicz 2017 review (PMC5751255), Tamer 2020 (PMC7394174), Gomes 2025 systematic review (PMC13338483), NIH ODS vitamin D HP fact sheet and USPSTF 2021 screening statement read. PMC12854560 (alopecia areata meta-analysis) fetch failed, so not cited. Removed: that meta-analysis, Rasheed study year (2012/2013 conflict in review), Gerkowicz journal name (not on page), calcipotriol alopecia areata figures, ODS review date (summary-only), Gomes co-author order. Live page not yet in search, so not fetched."
+ },
+ {
+  "date": "2026-12-14",
+  "at": "2026-12-16T08:15:00-08:00",
+  "result": "published",
+  "path": "/hair/peppermint-oil-hair/",
+  "facts_checked": 30,
+  "removed": 3,
+  "live_verified": false,
+  "social_caption": true,
+  "note": "Catch-up (due Dec 7). Written and fact-checked in the Dec 14 run; push refused (403, repo not attached to the run's session) until the owner attached it Dec 16; went live Dec 16. Oh 2014 (PMC4289931), Bin Rubaian 2024 (PMC11549889), NCCIH peppermint oil page read. Not used: menthol content, funding (not stated), paper receipt dates. Europe PMC CIR peppermint safety record returned no abstract, not cited."
+ },
+ {
+  "date": "2026-12-14",
+  "at": "2026-12-16T08:15:00-08:00",
+  "result": "published",
+  "path": "/news/vaginal-laser-menopause-cochrane-review/",
+  "facts_checked": 35,
+  "removed": 3,
+  "live_verified": false,
+  "social_caption": true,
+  "note": "Catch-up (due Dec 9). Written and fact-checked in the Dec 14 run; push refused (403, repo not attached to the run's session) until the owner attached it Dec 16; went live Dec 16. Cochrane plain-language summary and Dec 4 news release, FDA commissioner statement read. FDA safety communication page and FDA OWH Aug 2018 page failed to load; FDA warning date, GSM prevalence and 2023 review version left out. 'low-dose' estrogen wording removed (not in source)."
  }
 ]
