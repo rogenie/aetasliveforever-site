@@ -518,6 +518,28 @@
    "live_verified": false,
    "social_caption": true,
    "note": "Catch-up (due Dec 9). Written and fact-checked in the Dec 14 run; push refused (403, repo not attached to the run's session) until the owner attached it Dec 16; went live Dec 16. Cochrane plain-language summary and Dec 4 news release, FDA commissioner statement read. FDA safety communication page and FDA OWH Aug 2018 page failed to load; FDA warning date, GSM prevalence and 2023 review version left out. 'low-dose' estrogen wording removed (not in source)."
+  },
+  {
+   "date": "2026-12-18",
+   "at": "2026-12-18T06:40:00-08:00",
+   "result": "published",
+   "path": "/hair/caffeine-shampoo-hair-loss/",
+   "facts_checked": 34,
+   "removed": 4,
+   "live_verified": false,
+   "social_caption": true,
+   "note": "Catch-up (due Dec 16, moved from Dec 11). Review sheet: nothing new to apply. Dhurat 2017 (PMC5804833) and Szendzielorz & Spiewak 2025 review (PMC11720832, first 100k chars) read. Removed: claim of placebo-controlled minoxidil trials in women (not opened this run), 'plucked-hair' wording, 'probably low-risk', absolute 'no placebo trial in women' claim. Product brand names left out."
+  },
+  {
+   "date": "2026-12-18",
+   "at": "2026-12-18T06:40:00-08:00",
+   "result": "published",
+   "path": "/hair/collagen-for-hair/",
+   "facts_checked": 38,
+   "removed": 3,
+   "live_verified": false,
+   "social_caption": true,
+   "note": "On schedule. Kim/Oh 2026 RCT (PMC13816643), Bielach-Bazyluk 2026 Nutrients review (PMC13364118) and Alanazi 2026 meta-analysis (PMC13063204) read. Removed: keratin vs collagen hair-structure claim (no source opened), Hwang 2026 cellulite trial (population mismatch in review), review's 'Gwon et al.' attribution (conflicts with paper's authors). Product names left out."
   }
  ]
 }
