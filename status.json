@@ -1,5 +1,5 @@
 {
- "built": "2026-12-16",
+ "built": "2026-12-18",
  "cadence": "3 a week (Mon/Wed/Fri), owner's choice Nov 2026 while the new domain builds trust. Mon/Fri: Hair (growth focus). Wed: research news when the scout finds one, otherwise an evergreen article from another section.",
  "items": [
   {
@@ -185,14 +185,18 @@
    "url": "https://aetasliveforever.com/news/vaginal-laser-menopause-cochrane-review/"
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-18",
    "hub": "hair",
-   "status": "todo"
+   "status": "written",
+   "title": "Caffeine shampoo and hair loss: lab results vs real scalps",
+   "url": "https://aetasliveforever.com/hair/caffeine-shampoo-hair-loss/"
   },
   {
    "date": "2026-12-18",
    "hub": "hair",
-   "status": "todo"
+   "status": "written",
+   "title": "Collagen supplements for hair: is there any evidence?",
+   "url": "https://aetasliveforever.com/hair/collagen-for-hair/"
   },
   {
    "date": "2026-12-21",

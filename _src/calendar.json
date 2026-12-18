@@ -384,11 +384,11 @@
    "note": "Catch-up: originally due 2026-12-09; published 2026-12-14 (missed runs)."
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-18",
    "hub": "hair",
    "path": "/hair/caffeine-shampoo-hair-loss/",
    "title": "Caffeine shampoo and hair loss: lab results vs real scalps",
-   "status": "todo",
+   "status": "published",
    "kind": "evergreen",
    "brief": {
     "angle": "Lab studies on hair follicles, the human studies of caffeine topicals (including any comparison with minoxidil), how long a shampoo stays on the scalp, and the honest bottom line.",
@@ -397,14 +397,15 @@
      "/hair/female-hair-loss-causes/"
     ]
    },
-   "note": "Moved from 2026-12-11 on 2026-12-14: more than 2 items were due (2-per-run cap); later items pushed back two slots."
+   "note": "Moved from 2026-12-11 on 2026-12-14: more than 2 items were due (2-per-run cap); later items pushed back two slots. Catch-up: published 2026-12-18.",
+   "url": "https://aetasliveforever.com/hair/caffeine-shampoo-hair-loss/"
   },
   {
    "date": "2026-12-18",
    "hub": "hair",
    "path": "/hair/collagen-for-hair/",
    "title": "Collagen supplements for hair: is there any evidence?",
-   "status": "todo",
+   "status": "published",
    "kind": "evergreen",
    "brief": {
     "angle": "Human trials of collagen supplements that measured hair (vs skin), study funding, and what's plausible vs proven. Link to the ÆTAS collagen-for-skin article.",
@@ -413,7 +414,8 @@
      "/hair/female-hair-loss-causes/"
     ]
    },
-   "note": "Moved from 2026-12-14 on 2026-12-14: more than 2 items were due (2-per-run cap); later items pushed back two slots."
+   "note": "Moved from 2026-12-14 on 2026-12-14: more than 2 items were due (2-per-run cap); later items pushed back two slots.",
+   "url": "https://aetasliveforever.com/hair/collagen-for-hair/"
   },
   {
    "date": "2026-12-21",

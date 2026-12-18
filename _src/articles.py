@@ -2144,6 +2144,120 @@ article("/news/vaginal-laser-menopause-cochrane-review/", "/news/", "Latest Rese
  [("Damkjaer MW, Jespersen C, Leth L&oslash;kkegaard EC, Graae E, Salazar J, Schroll JB. Vaginal energy-based devices for genitourinary syndrome of menopause. Cochrane Database of Systematic Reviews 2026, Issue 12, CD014743.pub2 (plain language summary)", "https://www.cochrane.org/evidence/CD014743_do-vaginal-energy-based-devices-help-relieve-symptoms-affecting-vagina-and-bladder-after-menopause"),
   ("Cochrane news release: Vaginal laser devices for menopause symptoms show no clear benefit (December 4, 2026)", "https://www.cochrane.org/about-us/news/vaginal-laser-devices-menopause-symptoms-show-no-clear-benefit"),
   ("US Food and Drug Administration. Statement on efforts to safeguard women&rsquo;s health from deceptive health claims and significant risks related to devices marketed for &ldquo;vaginal rejuvenation&rdquo;", "https://www.fda.gov/newsevents/newsroom/pressannouncements/ucm615130.htm")]),
+article("/hair/caffeine-shampoo-hair-loss/", "/hair/", "Hair",
+ "Caffeine Shampoo for Hair Loss: Lab Results vs Real Scalps",
+ "Caffeine shampoo and hair loss: lab results vs real scalps",
+ "Does caffeine shampoo help hair loss? What lab studies, the caffeine vs minoxidil trial in men, and the small studies in women actually show.",
+ "2026-12-18",
+ "Caffeine shampoos promise to &ldquo;energize&rdquo; tired follicles. Some of the research behind them is real, but most of it was done on follicles in a dish, on men, or without a comparison group.",
+ "<b>Caffeine for hair loss has promising lab results but thin evidence in women.</b> The strongest human trial compared a leave-on caffeine liquid with minoxidil in 210 men and found similar results, but it was open-label and funded by the caffeine product&rsquo;s maker. Studies of caffeine shampoos in women are small, and most had no comparison group.",
+ "human-trial",
+ [("Best evidence", "A 6-month open-label randomized trial in 210 men comparing a 0.2% caffeine liquid with 5% minoxidil (2017)"),
+  ("Women included?", "Not in that trial. Studies including women are small; most had no comparison group"),
+  ("What was tested", "In the main trial, 2 mL of a leave-on caffeine liquid twice daily, not a shampoo"),
+  ("Bottom line", "Plausible, but not proven for women&rsquo;s hair loss")],
+ """<h2>Why caffeine for hair loss became a thing</h2>
+<p>The idea started in the lab. Researchers kept human hair follicles alive in a dish and exposed them to caffeine. A 2025 review of caffeine in hair products (Szendzielorz and Spiewak, <i>Molecules</i>) summarizes this work, including a 2014 study of follicles from both men and women that found caffeine affected hair shaft growth and growth-related signals differently in male and female follicles.</p>
+<p><b>Follicles in a dish aren&rsquo;t a thinning scalp.</b> These studies show caffeine can act on follicle cells. They can&rsquo;t show that a product makes visible hair grow on a person.</p>
+
+<h2>Can caffeine from a shampoo reach the follicle?</h2>
+<p>This is the obvious objection: a shampoo is on your head for a minute or two, then rinsed away. The penetration research is more encouraging than you might expect. According to the 2025 review:</p>
+<ul>
+<li><b>Follicles are a fast route in.</b> Caffeine reached follicles faster than it crossed the surrounding skin, and follicles were the only fast absorption route in the first 20 minutes.</li>
+<li><b>It can build up there.</b> Caffeine accumulated in follicles at about 10 times the level of the surrounding skin, and could remain for up to 48 hours, even after repeated washing.</li>
+<li><b>The scalp is well suited to it.</b> Its follicle &ldquo;reservoir&rdquo; is 3 to 5 times larger than on the forehead or calf.</li>
+</ul>
+<p>The review also notes that some of this work used pig skin, which may absorb caffeine more readily than living human skin. <b>Getting caffeine into the follicle shows the idea is plausible; it doesn&rsquo;t show more hair.</b></p>
+
+<h2>Caffeine vs. minoxidil: what the trial in men found</h2>
+<p>The study most often quoted is a 2017 trial by Dhurat and colleagues in <i>Skin Pharmacology and Physiology</i>.</p>
+<ul>
+<li><b>Who:</b> 210 men aged 18 to 55 with male pattern hair loss, at five sites in India. 161 completed the study as planned.</li>
+<li><b>Design:</b> randomized, open-label (everyone knew which product they used), designed to test whether caffeine was &ldquo;not worse&rdquo; than minoxidil.</li>
+<li><b>What was tested:</b> 2 mL of a 0.2% caffeine liquid applied to the scalp twice daily, or 1 mL of 5% minoxidil solution twice daily, for 6 months. The caffeine product was a leave-on liquid, not a shampoo.</li>
+<li><b>What was measured:</b> the change in the share of hairs in the growing phase (anagen), from trichograms (a test that examines a sample of hairs).</li>
+<li><b>What was found:</b> the share of growing hairs rose by 10.6% with caffeine and 11.7% with minoxidil. The difference was inside the 5% margin the researchers set in advance, so they concluded caffeine was not inferior.</li>
+</ul>
+<p>Important limits:</p>
+<ul>
+<li><b>No women were included.</b></li>
+<li><b>There was no placebo group,</b> so we can&rsquo;t tell how much of the change either product caused.</li>
+<li><b>It was funded by the company that makes the caffeine product.</b> One author was a company employee and another a company consultant. The authors themselves noted the open-label design may have introduced bias.</li>
+<li>It measured growth-phase hairs, not hair counts or how full the hair looked.</li>
+</ul>
+
+<h2>Does caffeine shampoo work for women&rsquo;s hair loss?</h2>
+<p>The evidence in women is thin. The 2025 review rated each clinical study it found:</p>
+<table>
+<tr><th>Study (as summarized in the 2025 review)</th><th>Who</th><th>Comparison?</th><th>Evidence rating</th></tr>
+<tr><td>Caffeine shampoo, 2013</td><td>30 women with telogen effluvium (sudden shedding)</td><td>None</td><td>Very low</td></tr>
+<tr><td>Shampoo with 0.4% caffeine plus adenosine, 2024</td><td>84 women and men with thinning hair</td><td>Shampoo base without the actives</td><td>Medium</td></tr>
+<tr><td>Serum with 30 ingredients including caffeine, 2024</td><td>32 women and men with hair loss</td><td>None</td><td>Very low</td></tr>
+</table>
+<p>In the 84-person study, hair improved after the active shampoo but not the plain base. That&rsquo;s the most encouraging result in women so far, but it tested caffeine combined with another ingredient, so it can&rsquo;t isolate caffeine&rsquo;s effect.</p>
+<p>The review&rsquo;s authors concluded that most published trials offer a rather low level of evidence because of considerable design flaws, and called for double-blind, randomized, placebo-controlled trials. They also found the results promising. <b>Both things are true: interesting signals, no proof.</b></p>
+
+<h2>What this means for you</h2>
+<ul class="ticks">
+<li><b>Caffeine for hair loss is plausible but unproven in women.</b> None of the studies in women described above tested caffeine alone against a placebo.</li>
+<li><b>The &ldquo;as good as minoxidil&rdquo; claim comes from men,</b> used a leave-on liquid rather than a shampoo, had no placebo, and was industry-funded.</li>
+<li><b>Treatments with stronger evidence in women exist.</b> See our review of <a href="/hair/minoxidil-for-women/">minoxidil for women</a>.</li>
+<li><b>Find the cause first.</b> Shedding and thinning have different causes, from <a href="/hair/telogen-effluvium/">telogen effluvium</a> to <a href="/hair/female-hair-loss-causes/">female pattern hair loss</a> to iron or thyroid problems. Questions to ask your clinician: What type of hair loss do I have? Which tests make sense? Which treatments have been tested in women?</li>
+</ul>
+<p>Other remedies we&rsquo;ve checked: <a href="/hair/rosemary-oil-hair-growth/">rosemary oil</a> and <a href="/hair/peppermint-oil-hair/">peppermint oil</a>. More in <a href="/hair/">Hair</a>.</p>""",
+ [("Dhurat R, Chitallia J, May TW, et al. An Open-Label Randomized Multicenter Study Assessing the Noninferiority of a Caffeine-Based Topical Liquid 0.2% versus Minoxidil 5% Solution in Male Androgenetic Alopecia. Skin Pharmacology and Physiology, 2017;30(6):298&ndash;305", "https://pmc.ncbi.nlm.nih.gov/articles/PMC5804833/"),
+  ("Szendzielorz E, Spiewak R. Caffeine as an Active Molecule in Cosmetic Products for Hair Loss: Its Mechanisms of Action in the Context of Hair Physiology and Pathology. Molecules, 2025;30(1):167", "https://pmc.ncbi.nlm.nih.gov/articles/PMC11720832/")]),
+article("/hair/collagen-for-hair/", "/hair/", "Hair",
+ "Collagen for Hair: Is There Any Evidence?",
+ "Collagen supplements for hair: is there any evidence?",
+ "Do collagen supplements help hair? What the few human trials measured, who was studied, who paid, and why hair loss is a different question.",
+ "2026-12-18",
+ "Collagen powders are sold for &ldquo;hair, skin and nails.&rdquo; The skin research is the deepest of the three. For hair, there are only a handful of trials, and most didn&rsquo;t study hair loss.",
+ "<b>A few small trials suggest collagen peptides may improve how hair looks and feels, such as shine, strength and strand thickness, but none shows collagen alone treats hair loss.</b> The best trial studied adults with damaged hair, not thinning hair, and didn&rsquo;t measure hair density. Studies in hair loss used multi-ingredient supplements, so collagen&rsquo;s own role is unclear.",
+ "human-trial",
+ [("Best evidence", "A 24-week randomized, double-blind, placebo-controlled trial of collagen peptides in 80 adults with damaged hair (2026)"),
+  ("Women included?", "Yes. Most participants were women (60 of 72 who completed the study as planned)"),
+  ("Dose tested", "3 g a day of low-molecular-weight collagen peptides in that trial"),
+  ("Bottom line", "Possible cosmetic benefits for hair strands; no good evidence that collagen alone helps hair loss")],
+ """<h2>Collagen for hair vs. collagen for skin</h2>
+<p>If you&rsquo;ve read our look at <a href="/skin/collagen-supplements-skin-evidence/">collagen supplements for skin</a>, you know there are dozens of trials on skin elasticity and hydration, many funded by the industry. For hair, the evidence base is much smaller.</p>
+<p>A 2026 review in <i>Nutrients</i> (Bie&lstrok;ach-Bazyluk and colleagues) covered collagen&rsquo;s effects on skin, hair, nails and wound healing. On hair, it described potential benefits for thickness, strength and structure, but said <b>well-controlled trials are few, groups are small and varied, and hair results often rely on subjective scoring</b>. It also noted that a substantial share of collagen studies are industry-funded and test the sponsor&rsquo;s own product.</p>
+
+<h2>The best collagen trial for hair: damaged hair, not hair loss</h2>
+<p>The most rigorous hair trial so far was published in August 2026 in the <i>International Journal of Stem Cells</i> (Kim, Oh and colleagues).</p>
+<ul>
+<li><b>Who:</b> 80 Korean adults aged 19 to 60 with mild to moderate hair damage and <b>no diagnosed hair loss</b>. Of the 72 who completed the study as planned, 60 were women; average age was about 39 to 41.</li>
+<li><b>Design:</b> randomized, double-blind, placebo-controlled.</li>
+<li><b>What was tested:</b> 3 g a day of low-molecular-weight collagen peptides made from tilapia fish scales, or a placebo, for 24 weeks.</li>
+<li><b>What was found:</b> compared with placebo, the collagen group had more hair shine (the main measure), stronger strands, slightly thicker strands, a smoother strand surface under the microscope and higher satisfaction ratings. Scalp hydration didn&rsquo;t differ significantly. No side effects were reported.</li>
+<li><b>What it didn&rsquo;t measure:</b> hair density, meaning how many hairs you have.</li>
+</ul>
+<p>The trial was funded by Korean government grants, but one co-author works for the company that developed the collagen product. The authors say the company had no role in the design or analysis. They also noted that the results don&rsquo;t apply to people with medical hair loss.</p>
+<p><b>Shinier, stronger strands are a real but cosmetic result.</b> They aren&rsquo;t the same as regrowing hair.</p>
+
+<h2>Does collagen help hair loss?</h2>
+<p>The studies in people with hair loss tested combination products, which makes it impossible to credit collagen. The 2026 <i>Nutrients</i> review describes two:</p>
+<table>
+<tr><th>Study</th><th>Who</th><th>What was tested</th><th>Limit</th></tr>
+<tr><td>Milani and colleagues, 2023 (12-week randomized trial)</td><td>83 people with pattern hair loss or chronic telogen effluvium</td><td>A supplement with hydrolyzed collagen, amino acids, iron and selenium, added to standard treatment, vs standard treatment alone</td><td>The review says collagen&rsquo;s own contribution remains uncertain</td></tr>
+<tr><td>Addor and colleagues, 2018</td><td>Women with telogen effluvium</td><td>Two multi-ingredient supplements compared with each other, over 90 and 180 days</td><td>No placebo group</td></tr>
+</table>
+<p>A separate 2026 meta-analysis of commercial hair supplements (Alanazi and colleagues, <i>Journal of Cosmetic Dermatology</i>) pooled 14 studies with 967 participants. None of the products it analyzed was described as a collagen supplement. The authors noted that most trials to date were industry-supported and called for more independent research.</p>
+
+<h2>Before you try collagen for hair loss</h2>
+<p>Hair loss in women also has medical causes that a supplement can hide or delay finding: <a href="/hair/iron-ferritin-hair-loss/">low iron</a>, <a href="/hair/thyroid-hair-loss/">thyroid disease</a>, hormonal changes and <a href="/hair/telogen-effluvium/">stress-related shedding</a>.</p>
+
+<h2>The honest bottom line</h2>
+<ul class="ticks">
+<li><b>For hair quality:</b> one well-designed trial found shinier, stronger and slightly thicker strands after 24 weeks, mostly in women with damaged hair.</li>
+<li><b>For hair loss:</b> no trial of collagen alone. The hair-loss studies used multi-ingredient products.</li>
+<li><b>Funding matters:</b> many collagen and hair-supplement studies are tied to the companies selling the products.</li>
+<li><b>Questions to ask your clinician:</b> What type of hair loss do I have? Should my iron, thyroid or other labs be checked? Which treatments have been tested in women with my kind of hair loss?</li>
+</ul>
+<p>More evidence checks on hair supplements, including <a href="/hair/biotin-for-hair/">biotin</a> and <a href="/hair/vitamin-d-hair-loss/">vitamin D</a>, are in <a href="/hair/">Hair</a>. Start with <a href="/hair/female-hair-loss-causes/">the common causes of hair loss in women</a>.</p>""",
+ [("Kim TK, Oh J, et al. Efficacy and Safety of Low-Molecular-Weight Collagen Peptide GT for Improving Hair Condition in Individuals with Damaged Hair: A Randomized, Double-Blind, Placebo-Controlled Trial. International Journal of Stem Cells, 2026;19(4):454&ndash;467", "https://pmc.ncbi.nlm.nih.gov/articles/PMC13816643/"),
+  ("Bie&lstrok;ach-Bazyluk A, Jurga M, Flisiak I, Zbroch E. Dietary Collagen Supplementation as a Strategy for Skin Health: A Narrative Review of Clinical Effects on Skin, Hair, Nails, and Wound Healing. Nutrients, 2026;18(13):2141", "https://pmc.ncbi.nlm.nih.gov/articles/PMC13364118/"),
+  ("Alanazi R, Alshammari S, Aldossari K, et al. Evaluating the Effectiveness of Commercial Oral Supplements for Hair Growth: A Systematic Review and Meta-Analysis. Journal of Cosmetic Dermatology, 2026;25(4):e70817", "https://pmc.ncbi.nlm.nih.gov/articles/PMC13063204/")]),
 ]
 
 # Articles Vita pulled in the review sheet: never built or listed (paths in _src/pulled.json).
