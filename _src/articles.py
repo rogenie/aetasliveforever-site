@@ -2258,6 +2258,90 @@ article("/hair/collagen-for-hair/", "/hair/", "Hair",
  [("Kim TK, Oh J, et al. Efficacy and Safety of Low-Molecular-Weight Collagen Peptide GT for Improving Hair Condition in Individuals with Damaged Hair: A Randomized, Double-Blind, Placebo-Controlled Trial. International Journal of Stem Cells, 2026;19(4):454&ndash;467", "https://pmc.ncbi.nlm.nih.gov/articles/PMC13816643/"),
   ("Bie&lstrok;ach-Bazyluk A, Jurga M, Flisiak I, Zbroch E. Dietary Collagen Supplementation as a Strategy for Skin Health: A Narrative Review of Clinical Effects on Skin, Hair, Nails, and Wound Healing. Nutrients, 2026;18(13):2141", "https://pmc.ncbi.nlm.nih.gov/articles/PMC13364118/"),
   ("Alanazi R, Alshammari S, Aldossari K, et al. Evaluating the Effectiveness of Commercial Oral Supplements for Hair Growth: A Systematic Review and Meta-Analysis. Journal of Cosmetic Dermatology, 2026;25(4):e70817", "https://pmc.ncbi.nlm.nih.gov/articles/PMC13063204/")]),
+article("/hair/zinc-hair-loss/", "/hair/", "Hair",
+ "Zinc and Hair Loss: Deficiency, Testing and Too Much Zinc",
+ "Zinc and hair loss: deficiency, testing and too much zinc",
+ "Is low zinc behind your hair loss? What studies of zinc levels found, who is at risk of deficiency, testing limits, and why too much zinc causes problems.",
+ "2026-12-21",
+ "Zinc shows up in almost every &ldquo;hair, skin and nails&rdquo; supplement. Severe zinc deficiency can cause hair loss, but whether ordinary women with thinning hair are low in zinc is a different question.",
+ "Some studies found slightly lower blood zinc in people with hair loss, but the largest, with nearly 24,000 people, found a difference its authors called not clinically significant. <b>There&rsquo;s little evidence that zinc supplements help hair loss in people who aren&rsquo;t deficient,</b> and too much zinc over weeks can cause copper deficiency.",
+ "human-obs",
+ [("Best evidence", "A 2025 study of 23,975 adults&rsquo; medical records in Israel, plus smaller case-control studies"),
+  ("Women included?", "Yes. About 90% of the hair-loss group in the large study were women"),
+  ("Dose or protocol tested", "The main studies measured blood zinc; they didn&rsquo;t test supplements"),
+  ("Bottom line", "True deficiency matters, but low zinc is an uncommon explanation for typical hair loss in women")],
+ """<h2>Why zinc comes up in hair loss</h2>
+<p>Zinc is a mineral found in food and in many supplements. When it&rsquo;s seriously lacking, hair can suffer. The NIH Office of Dietary Supplements (ODS) lists hair loss (alopecia) among the signs of zinc deficiency, though it describes it in children. A 2018 review of vitamins and minerals in hair loss (Almohanna and colleagues, <i>Dermatology and Therapy</i>) calls hair loss a well-known sign of established zinc deficiency, with regrowth after it&rsquo;s corrected.</p>
+<p><b>The open question is whether milder, everyday differences in zinc matter for the kinds of hair loss most women have:</b> <a href="/hair/telogen-effluvium/">telogen effluvium</a> (sudden shedding) and <a href="/hair/female-hair-loss-causes/">female pattern hair loss</a>.</p>
+
+<h2>Is low zinc linked to hair loss? What the studies found</h2>
+<h3>A Korean study of 302 patients (2013)</h3>
+<p>Kil and colleagues (<i>Annals of Dermatology</i>) measured blood zinc in 302 outpatients with four kinds of hair loss: 94 with alopecia areata (patchy, autoimmune hair loss), 84 with male pattern hair loss, 77 with female pattern hair loss and 47 with telogen effluvium. They compared them with about 30 healthy people.</p>
+<ul>
+<li>Average zinc was lower in the patients: 84.3 vs. 97.9 micrograms per deciliter (&micro;g/dL).</li>
+<li>A level under 70 &micro;g/dL was more common in the alopecia areata and telogen effluvium groups.</li>
+<li>Copper levels didn&rsquo;t differ.</li>
+</ul>
+<p>Limits: the comparison group was small, and the authors noted that the patients&rsquo; average was still inside their lab&rsquo;s normal range. They proposed that zinc might play a role, especially in alopecia areata and telogen effluvium, as a hypothesis.</p>
+
+<h3>A records study of nearly 24,000 adults (2025)</h3>
+<p>A larger and more recent study (Liran and colleagues, <i>Healthcare</i>) looked at 20 years of records from a major Israeli health plan. It compared 2,279 adults whose zinc was tested within six months of a hair-loss diagnosis with 21,696 adults tested for other reasons. In the hair-loss group, 89.5% were women.</p>
+<ul>
+<li>Median zinc was 96 &micro;g/dL in the hair-loss group and 99 &micro;g/dL in the comparison group.</li>
+<li>That difference was statistically significant only because the study was huge. <b>The authors called it minor and not clinically significant.</b></li>
+<li>They suggested zinc shouldn&rsquo;t be routinely tested when investigating hair loss.</li>
+</ul>
+<p>It&rsquo;s a records study, so it can&rsquo;t show cause, didn&rsquo;t know zinc levels before the hair loss started, and didn&rsquo;t capture diet or supplement use.</p>
+
+<h3>The mixed picture</h3>
+<p>The 2018 review describes the data for telogen effluvium and pattern hair loss as not consistent. In one study it cites, 9.6% of 115 people with telogen effluvium were zinc deficient. Another found no difference between 40 people with chronic telogen effluvium and 30 without. The review did not recommend zinc screening for telogen effluvium or pattern hair loss.</p>
+
+<h2>Do zinc supplements help hair loss?</h2>
+<p>The trial evidence is thin and mostly in alopecia areata, not the hair loss typical in midlife women. The 2018 review describes one double-blind, placebo-controlled trial from 1981 in alopecia areata that found no improvement with zinc, and a small uncontrolled study of 15 patients with mixed results. It concluded that evidence on zinc supplements for alopecia areata is lacking.</p>
+<p><b>No good trial shows zinc regrows hair in women with telogen effluvium or female pattern hair loss who aren&rsquo;t deficient.</b> Correcting a true deficiency is a different matter, and that&rsquo;s for your clinician to diagnose.</p>
+
+<h2>Who is at risk of zinc deficiency?</h2>
+<p>ODS lists groups more likely to have low zinc:</p>
+<ul>
+<li>People with digestive conditions such as inflammatory bowel disease or celiac disease, or who&rsquo;ve had certain weight-loss surgeries</li>
+<li>Vegetarians and vegans</li>
+<li>Pregnant and breastfeeding women</li>
+<li>People with alcohol use disorder</li>
+</ul>
+<p>If one of these fits you and you&rsquo;re losing hair, it&rsquo;s worth raising with your clinician.</p>
+
+<h2>Testing zinc for hair loss: what the number can and can&rsquo;t tell you</h2>
+<p>Zinc is usually checked with a serum or plasma blood test. ODS gives these reference points:</p>
+<table>
+<tr><th>Serum or plasma zinc</th><th>What ODS says</th></tr>
+<tr><td>80&ndash;120 &micro;g/dL</td><td>Healthy range</td></tr>
+<tr><td>Below 70 &micro;g/dL (women)</td><td>Inadequate zinc status</td></tr>
+</table>
+<p><b>A single result is an imperfect measure.</b> ODS notes that levels vary with age, sex, time of day, infection and other factors, and don&rsquo;t always track how much zinc you eat.</p>
+
+<h2>Too much zinc: the upper limit and copper deficiency</h2>
+<p>This is where &ldquo;more is better&rdquo; backfires. ODS sets the Tolerable Upper Intake Level for adults at 40 mg a day from all sources. The Recommended Dietary Allowance for women 19 and older is 8 mg a day (11 mg in pregnancy, 12 mg while breastfeeding). Talk to your clinician before taking zinc supplements.</p>
+<ul>
+<li><b>Copper deficiency:</b> ODS says intakes of 50 mg or more a day over weeks can interfere with copper absorption. The ODS copper fact sheet lists effects of copper deficiency including anemia, bone problems and problems with balance and coordination.</li>
+<li><b>Other effects of high intake:</b> lower immune function and lower HDL (&ldquo;good&rdquo;) cholesterol.</li>
+<li><b>Short-term overdose:</b> nausea, vomiting, loss of appetite, stomach upset, headaches and dizziness.</li>
+<li><b>Hidden sources:</b> overuse of zinc-containing denture creams has caused neurological symptoms and anemia.</li>
+</ul>
+<p><b>Medicine interactions:</b> ODS says zinc can reduce absorption of quinolone and tetracycline antibiotics and of penicillamine, and that thiazide diuretics increase zinc loss in urine. Ask your pharmacist or clinician about timing, and don&rsquo;t change any medication on your own.</p>
+
+<h2>The honest bottom line</h2>
+<ul class="ticks">
+<li><b>Severe zinc deficiency can cause hair loss,</b> but the largest study found only a tiny, not clinically meaningful difference in zinc between adults with and without hair loss.</li>
+<li><b>No good evidence shows zinc supplements help hair loss</b> in women who aren&rsquo;t deficient.</li>
+<li><b>Too much zinc has real costs,</b> including copper deficiency. The adult upper limit is 40 mg a day.</li>
+<li><b>Questions to ask your clinician:</b> Does anything in my health history put me at risk of low zinc? Which tests make sense for my type of hair loss? Could my <a href="/hair/iron-ferritin-hair-loss/">iron</a> or <a href="/hair/thyroid-hair-loss/">thyroid</a> be the issue?</li>
+</ul>
+<p>More on lab tests and supplements: <a href="/hair/hair-loss-lab-tests/">lab tests for hair loss</a>, <a href="/hair/vitamin-d-hair-loss/">vitamin D</a>, <a href="/hair/biotin-for-hair/">biotin</a> and <a href="/hair/collagen-for-hair/">collagen</a>. All in <a href="/hair/">Hair</a>.</p>""",
+ [("Kil MS, Kim CW, Kim SS. Analysis of Serum Zinc and Copper Concentrations in Hair Loss. Annals of Dermatology, 2013;25(4):405&ndash;409", "https://pmc.ncbi.nlm.nih.gov/articles/PMC3870206/"),
+  ("Liran O, Vered S, Cohen B, et al. Hair Loss and Zinc Deficiency: A Cross-Sectional Study. Healthcare (Basel), 2025;13(22):2965", "https://pmc.ncbi.nlm.nih.gov/articles/PMC12652007/"),
+  ("Almohanna HM, Ahmed AA, Tsatalis JP, Tosti A. The Role of Vitamins and Minerals in Hair Loss: A Review. Dermatology and Therapy, 2018;9(1):51&ndash;70", "https://pmc.ncbi.nlm.nih.gov/articles/PMC6380979/"),
+  ("NIH Office of Dietary Supplements. Zinc: Fact Sheet for Health Professionals", "https://ods.od.nih.gov/factsheets/Zinc-HealthProfessional/"),
+  ("NIH Office of Dietary Supplements. Copper: Fact Sheet for Health Professionals", "https://ods.od.nih.gov/factsheets/Copper-HealthProfessional/")]),
 ]
 
 # Articles Vita pulled in the review sheet: never built or listed (paths in _src/pulled.json).

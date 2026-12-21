@@ -422,7 +422,7 @@
    "hub": "hair",
    "path": "/hair/zinc-hair-loss/",
    "title": "Zinc and hair loss: deficiency, testing and too much zinc",
-   "status": "todo",
+   "status": "published",
    "kind": "evergreen",
    "brief": {
     "angle": "Studies on zinc levels in hair loss, NIH ODS on deficiency and upper limits, copper deficiency from excess zinc. No dose recommendations.",
@@ -430,7 +430,8 @@
      "/hair/",
      "/hair/female-hair-loss-causes/"
     ]
-   }
+   },
+   "url": "https://aetasliveforever.com/hair/zinc-hair-loss/"
   },
   {
    "date": "2026-12-23",
