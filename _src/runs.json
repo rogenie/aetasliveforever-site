@@ -284,5 +284,16 @@
   "live_verified": false,
   "social_caption": true,
   "note": "On schedule. Kim/Oh 2026 RCT (PMC13816643), Bielach-Bazyluk 2026 Nutrients review (PMC13364118) and Alanazi 2026 meta-analysis (PMC13063204) read. Removed: keratin vs collagen hair-structure claim (no source opened), Hwang 2026 cellulite trial (population mismatch in review), review's 'Gwon et al.' attribution (conflicts with paper's authors). Product names left out."
+ },
+ {
+  "date": "2026-12-21",
+  "at": "2026-12-21T06:30:00-08:00",
+  "result": "published",
+  "path": "/hair/zinc-hair-loss/",
+  "facts_checked": 45,
+  "removed": 4,
+  "live_verified": false,
+  "social_caption": true,
+  "note": "On schedule. Review sheet: nothing new to apply. Kil 2013 (PMC3870206), Liran 2025 (PMC12652007), Almohanna 2018 review (PMC6380979, first 100k chars), ODS zinc and copper HP fact sheets read. Removed: zinc's general functions (not confirmed), exact control count (30 vs 32 conflict; written as 'about 30'), Kil TE odds ratio (abstract/results conflict), 1981 trial dose and 60 mg/day copper figure (left out)."
  }
 ]
