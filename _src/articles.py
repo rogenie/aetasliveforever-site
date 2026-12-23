@@ -2342,6 +2342,89 @@ article("/hair/zinc-hair-loss/", "/hair/", "Hair",
   ("Almohanna HM, Ahmed AA, Tsatalis JP, Tosti A. The Role of Vitamins and Minerals in Hair Loss: A Review. Dermatology and Therapy, 2018;9(1):51&ndash;70", "https://pmc.ncbi.nlm.nih.gov/articles/PMC6380979/"),
   ("NIH Office of Dietary Supplements. Zinc: Fact Sheet for Health Professionals", "https://ods.od.nih.gov/factsheets/Zinc-HealthProfessional/"),
   ("NIH Office of Dietary Supplements. Copper: Fact Sheet for Health Professionals", "https://ods.od.nih.gov/factsheets/Copper-HealthProfessional/")]),
+article("/procedures/microneedling-skin-over-40/", "/procedures/", "Procedures",
+ "Microneedling for Skin Over 40: What Studies Show",
+ "Microneedling for skin over 40: what studies show",
+ "Does microneedling help wrinkles and scars after 40? What the studies found, what FDA has cleared, side effects, downtime and questions to ask.",
+ "2026-12-23",
+ "Microneedling uses many tiny needles to make controlled punctures in the skin. It&rsquo;s sold for fine lines, texture and scars. The studies are encouraging, but most are small and many had no comparison group.",
+ "<b>Microneedling has FDA-cleared devices for facial wrinkles and acne scars, and small studies report smoother skin and shallower wrinkles, but well-controlled trials are few.</b> Redness, swelling and pain for a few days are common; serious problems are rare but include infection, scarring and dark spots. No microneedling device is FDA-authorized for over-the-counter sale.",
+ "review",
+ [("Best evidence", "Small clinical studies, plus a 2026 systematic review of radiofrequency microneedling (20 studies, 558 people, only 4 randomized trials)"),
+  ("Women included?", "Yes. 531 of 558 people in the 2026 review were women; average age about 50"),
+  ("Protocol tested", "Varied. One photoaging study used 6 sessions two weeks apart"),
+  ("Bottom line", "Small studies suggest modest improvement in texture and scars; side effects are usually short-lived but real")],
+ """<h2>What microneedling does to your skin</h2>
+<p>Microneedling punctures the skin with rows of very fine needles. A 2025 review in <i>Postepy Dermatologii i Alergologii</i> (Ciozda and colleagues) describes the idea: the tiny wounds set off a controlled healing response, with growth factors released and new collagen laid down. Final effects take about <b>3 to 6 months</b> to develop.</p>
+<p>The FDA explains that products with short needles touch only the top layer of skin, while longer needles reach living cells, nerves and blood vessels. <b>That&rsquo;s the difference between a cosmetic roller and a medical procedure.</b></p>
+
+<h2>What the FDA has cleared microneedling for</h2>
+<p>According to the FDA&rsquo;s October 2025 consumer update:</p>
+<ul>
+<li>FDA-cleared microneedling devices are for <b>facial acne scars, facial wrinkles, neck wrinkles and abdominal scars</b>, in patients 22 and older.</li>
+<li>Radiofrequency microneedling devices, which add heat through the needles, are cleared for facial wrinkles and other treatments.</li>
+<li><b>No microneedling medical device is authorized for over-the-counter sale, for hair loss, or for use with other products</b>, such as serums applied during treatment.</li>
+<li>Home rollers with short, blunt needles that claim only to exfoliate generally aren&rsquo;t regulated as medical devices.</li>
+</ul>
+
+<h2>Does microneedling work for wrinkles and skin over 40?</h2>
+<p>The research is real but thin. The 2025 review summarizes a photoaging study (El-Domyati and colleagues, 2015) of <b>10 people aged 38 to 60</b> who had six roller treatments two weeks apart. Three months later the researchers reported shallower wrinkles, better texture, and more collagen in skin samples. It&rsquo;s a useful signal, but with 10 people it can&rsquo;t tell you how much difference to expect.</p>
+
+<h3>Radiofrequency microneedling: the larger review</h3>
+<p>A 2026 systematic review in the <i>Journal of Cosmetic Dermatology</i> (Kumar and colleagues) pooled studies of radiofrequency microneedling for facial rejuvenation:</p>
+<ul>
+<li><b>Who:</b> 558 people in 20 studies, 531 of them women, average age 49.8 (range 38 to 85).</li>
+<li><b>Design:</b> only 4 randomized controlled trials; the rest were prospective studies and case series, many without a control group.</li>
+<li><b>Findings:</b> half the studies (10 of 20) reported overall improvement in more than 90% of patients; 7 reported better texture and 5 reported lifting or tightening.</li>
+<li><b>Follow-up:</b> 1 to 12 months, and only 3 studies looked at results a year or more later.</li>
+</ul>
+<p>Two limits matter. The authors noted likely publication bias, because every uncontrolled study reported positive results. And <b>two of the authors work for a device maker whose devices appear in several of the included studies</b>, and another is a speaker for that company.</p>
+
+<h2>Microneedling for acne scars</h2>
+<p>Facial acne scars are one of the uses FDA-cleared devices are for. The 2025 review describes a study of 56 people with atrophic (pitted) acne scars treated with a motorized pen four times, four weeks apart. At three months, scars improved regardless of how severe they were at the start. These were not placebo-controlled results.</p>
+
+<h2>How long do results last?</h2>
+<p>That&rsquo;s one of the biggest unknowns. The FDA notes you may need more than one procedure and that improvements may be temporary. In the 2026 review, only 3 of 20 studies followed people for a year or longer.</p>
+
+<h2>Microneedling side effects and downtime</h2>
+<p>A 2021 systematic review (Gowda and colleagues, <i>Journal of Clinical and Aesthetic Dermatology</i>) looked at 51 articles covering 1,029 patients. It called microneedling relatively safe with minimal adverse effects, and found:</p>
+<table>
+<tr><th>Effect</th><th>What the review found</th></tr>
+<tr><td>Redness</td><td>Very common: in 84% of pen-device patients and 51% of roller patients. Usually gone in 3 to 7 days</td></tr>
+<tr><td>Pain</td><td>Common: 72% with pens and 53% with rollers, even though most studies used numbing cream</td></tr>
+<tr><td>Dark spots after inflammation</td><td>About 7% with rollers and radiofrequency devices; a particular concern in darker skin</td></tr>
+<tr><td>&ldquo;Tram-track&rdquo; scarring (lines of marks)</td><td>10.5% with rollers, 6.5% with radiofrequency</td></tr>
+<tr><td>Infection</td><td>Rare: two reports, both with rollers, one with a home roller</td></tr>
+<tr><td>Granuloma reactions</td><td>Three patients, after topical products were applied with roller treatment</td></tr>
+</table>
+<p>Average downtime was up to 3.7 days in one study. The review warned that adding topical products or combining procedures raises risk, and that home devices carry extra risk without professional technique.</p>
+<p>The FDA lists common temporary effects as bleeding, bruising, redness, tightness, itching and peeling, and less common ones as dark or light spots, lines on the face, cold sore flare-ups, swollen lymph nodes and infection. <b>It warns that re-using needle cartridges can cause or spread infection.</b></p>
+
+<h2>Who should be cautious</h2>
+<p>The FDA says to discuss microneedling carefully with a provider if you have a bleeding or clotting disorder or take blood thinners, have eczema or diabetes, have a weakened immune system, or are allergic to numbing medicine. The 2025 review lists active acne, cold sores or other infections in the area, a tendency to keloid scars, pregnancy or breastfeeding, and nickel allergy (the needles contain nickel) as reasons not to treat. Don&rsquo;t stop or change any medication on your own; ask your clinician.</p>
+
+<h2>Questions to ask a board-certified provider</h2>
+<ul class="ticks">
+<li>Is the device FDA-cleared for what I want treated?</li>
+<li>Is a new, sterile needle cartridge used for each patient and each session?</li>
+<li>Will any product be applied to my skin during treatment, and is that use authorized?</li>
+<li>Am I a good candidate, given my skin tone, medications and skin conditions?</li>
+<li>How many sessions are usual, and what should I realistically expect and when?</li>
+<li>How should I care for my skin afterward? (The FDA notes skin may be more sensitive to sun and to products with retinol, glycolic acid or alcohol.)</li>
+</ul>
+
+<h2>The honest bottom line</h2>
+<ul class="ticks">
+<li><b>Microneedling has FDA-cleared uses</b> for facial wrinkles and acne scars, and small studies report modest improvements.</li>
+<li><b>The evidence is mostly small and uncontrolled,</b> and some is industry-linked. How long results last is unclear.</li>
+<li><b>Short-term redness, pain and swelling are expected;</b> dark spots, scarring and infection are uncommon but possible, especially with home rollers or added products.</li>
+</ul>
+<p>Comparing options? See what the evidence shows for <a href="/skin/red-light-therapy-skin-over-40/">red light therapy</a> and <a href="/skin/collagen-supplements-skin-evidence/">collagen supplements</a>, and our report on <a href="/news/vaginal-laser-menopause-cochrane-review/">vaginal laser treatments</a>. More in <a href="/procedures/">Procedures</a> and <a href="/skin/">Skin</a>.</p>
+<p><b>Talk to a board-certified dermatologist or plastic surgeon about whether this is right for you.</b></p>""",
+ [("US Food and Drug Administration. Microneedling Devices: Getting to the Point on Benefits, Risks and Safety (October 2025)", "https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety"),
+  ("Gowda A, Healey B, Ezaldein H, Merati M. A Systematic Review Examining the Potential Adverse Effects of Microneedling. Journal of Clinical and Aesthetic Dermatology, 2021;14(1):45&ndash;54", "https://pmc.ncbi.nlm.nih.gov/articles/PMC7869810/"),
+  ("Kumar N, Suh DH, Lee SJ, Kasif SA, Carruthers JDA. Radiofrequency Microneedling for Facial Rejuvenation: A Systematic Review. Journal of Cosmetic Dermatology, 2026;25(4):e70845", "https://pmc.ncbi.nlm.nih.gov/articles/PMC13058395/"),
+  ("Ciozda A, Firlej E, Kowalska W, Kwiatkowska M, Bartosi&nacute;ska J. Micro-needling: current state of knowledge and clinical applications: a review. Postepy Dermatologii i Alergologii, 2025;42(5):439&ndash;443", "https://pmc.ncbi.nlm.nih.gov/articles/PMC12621213/")]),
 ]
 
 # Articles Vita pulled in the review sheet: never built or listed (paths in _src/pulled.json).

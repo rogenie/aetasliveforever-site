@@ -438,11 +438,12 @@
    "hub": "procedures",
    "path": "/procedures/microneedling-skin-over-40/",
    "title": "Microneedling for skin over 40: what studies show",
-   "status": "todo",
+   "status": "published",
    "kind": "evergreen",
    "brief": {
     "angle": "What microneedling does (controlled skin injury, collagen remodeling), the controlled trials and reviews for wrinkles, texture and acne scars; in-office vs at-home rollers (FDA classifies microneedling devices; at-home use and infection risk); with or without PRP or radiofrequency; downtime, side effects and who should avoid it (active acne, keloids, isotretinoin) per AAD and FDA sources; questions to ask a board-certified dermatologist. No prices, providers or brands."
-   }
+   },
+   "url": "https://aetasliveforever.com/procedures/microneedling-skin-over-40/"
   },
   {
    "date": "2026-12-25",
