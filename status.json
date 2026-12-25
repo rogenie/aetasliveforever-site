@@ -568,6 +568,17 @@
    "live_verified": false,
    "social_caption": true,
    "note": "On schedule. Review sheet: nothing new to apply. FDA consumer update (Oct 2025), Gowda 2021 (PMC7869810), Kumar 2026 RF review (PMC13058395), Ciozda 2025 review (PMC12621213) read. Merati 2020 growth-factor RCT read but not cited (no microneedling-alone control, session count conflict, sponsor-funded). Not used: isotretinoin contraindication and AAD guidance (no allowed source opened), 'best established for acne scars' claim, RF review's 22-vs-20 study count (used 20), device brand names."
+  },
+  {
+   "date": "2026-12-25",
+   "at": "2026-12-25T06:30:00-08:00",
+   "result": "published",
+   "path": "/hair/onion-juice-hair/",
+   "facts_checked": 30,
+   "removed": 5,
+   "live_verified": false,
+   "social_caption": true,
+   "note": "On schedule. Review sheet: nothing new to apply. Original Sharquie 2002 paper (Wiley) failed to load; study described from Hosking 2018 (PMC6388561), Ahmed 2025 (PMC12324729) and Paiewonsky 2022 (PMC10083897) reviews; NIAMS AA treatment page read (NIAMS overview page failed). Sample size conflicts across reviews (62 vs 23 in onion arm), stated as unclear rather than given. Removed: 'crude' juice, review quality rating, claim that irritant mechanism mirrors medical treatments, sex breakdown, regrowth onset timing."
   }
  ]
 }
