@@ -450,7 +450,7 @@
    "hub": "hair",
    "path": "/hair/onion-juice-hair/",
    "title": "Onion juice for hair: the small study behind the trend",
-   "status": "todo",
+   "status": "published",
    "kind": "evergreen",
    "brief": {
     "angle": "The 2002 study in alopecia areata (Sharquie and Al-Obaidi): design, size, limits; nothing in female pattern hair loss; skin irritation. Clear bottom line.",
@@ -458,7 +458,8 @@
      "/hair/",
      "/hair/female-hair-loss-causes/"
     ]
-   }
+   },
+   "url": "https://aetasliveforever.com/hair/onion-juice-hair/"
   },
   {
    "date": "2026-12-28",

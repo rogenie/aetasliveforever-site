@@ -2425,6 +2425,60 @@ article("/procedures/microneedling-skin-over-40/", "/procedures/", "Procedures",
   ("Gowda A, Healey B, Ezaldein H, Merati M. A Systematic Review Examining the Potential Adverse Effects of Microneedling. Journal of Clinical and Aesthetic Dermatology, 2021;14(1):45&ndash;54", "https://pmc.ncbi.nlm.nih.gov/articles/PMC7869810/"),
   ("Kumar N, Suh DH, Lee SJ, Kasif SA, Carruthers JDA. Radiofrequency Microneedling for Facial Rejuvenation: A Systematic Review. Journal of Cosmetic Dermatology, 2026;25(4):e70845", "https://pmc.ncbi.nlm.nih.gov/articles/PMC13058395/"),
   ("Ciozda A, Firlej E, Kowalska W, Kwiatkowska M, Bartosi&nacute;ska J. Micro-needling: current state of knowledge and clinical applications: a review. Postepy Dermatologii i Alergologii, 2025;42(5):439&ndash;443", "https://pmc.ncbi.nlm.nih.gov/articles/PMC12621213/")]),
+article("/hair/onion-juice-hair/", "/hair/", "Hair",
+ "Onion Juice for Hair: The Small Study Behind the Trend",
+ "Onion juice for hair: the small study behind the trend",
+ "Does onion juice regrow hair? The one small 2002 trial was in alopecia areata, not thinning hair. What it found, its limits, and side effects.",
+ "2026-12-25",
+ "Onion juice is a social media hair-growth favorite. Nearly every claim traces back to one small study from 2002, and it wasn&rsquo;t about the kind of thinning most women in midlife notice.",
+ "<b>The only human trial of onion juice for hair studied alopecia areata, an autoimmune condition that causes round bald patches, not female pattern thinning.</b> Most of the onion juice group regrew hair over about two months, compared with few of those who used tap water. But the study was small, and hair in alopecia areata often regrows on its own. There&rsquo;s no evidence onion juice helps female pattern hair loss.",
+ "human-trial",
+ [("Best evidence", "One small single-blind trial in alopecia areata, onion juice vs. tap water (Sharquie and Al-Obaidi, 2002)"),
+  ("Women included?", "Not reported in the reviews we could open"),
+  ("What was tested", "Onion juice applied to bald patches twice daily, compared with tap water, for about 8 weeks"),
+  ("Bottom line", "An interesting early result in patchy autoimmune hair loss; untested in female pattern hair loss or shedding")],
+ """<h2>Where the onion juice hair growth claim comes from</h2>
+<p>The study is Sharquie and Al-Obaidi, published in the <i>Journal of Dermatology</i> in 2002. Later reviews describe it, and they agree on the main outline:</p>
+<ul>
+<li><b>Who:</b> people with <b>alopecia areata</b>, an autoimmune condition in which the immune system attacks hair follicles and causes patchy hair loss.</li>
+<li><b>Design:</b> a single-blind, placebo-controlled trial. One group applied onion juice to the patches; the comparison group applied tap water.</li>
+<li><b>How long:</b> twice daily for about two months (8 weeks).</li>
+<li><b>What was found:</b> full hair regrowth in about 87% of the onion juice group vs. about 13% of the tap water group.</li>
+</ul>
+<p><b>How many people took part isn&rsquo;t clear from the sources we could open.</b> Two reviews report 62 participants; another describes 23 people treated with onion juice. We couldn&rsquo;t access the original paper to settle it. Either way, it was a small study, and the reviews we read don&rsquo;t say how many participants were women.</p>
+
+<h2>Why this study doesn&rsquo;t answer the question most women are asking</h2>
+<p><b>Alopecia areata isn&rsquo;t female pattern hair loss.</b> It causes smooth, round patches of hair loss. Most women in midlife who notice thinning have <a href="/hair/female-hair-loss-causes/">female pattern hair loss</a> (a gradual widening at the part) or <a href="/hair/telogen-effluvium/">telogen effluvium</a> (shedding after stress, illness or other triggers). Neither was studied.</p>
+<p>There&rsquo;s a second problem. The NIH&rsquo;s National Institute of Arthritis and Musculoskeletal and Skin Diseases (NIAMS) says that for many people with alopecia areata, <b>hair grows back without any treatment</b>, and milder cases may need none. That makes a small, short study hard to interpret, especially since tap water is easy to tell apart from strong-smelling onion juice.</p>
+
+<h2>Has anything been tested since?</h2>
+<p>Not much. A 2025 review of herbal remedies for hair loss (Ahmed and colleagues, <i>Skin Appendage Disorders</i>) still cited this 2002 study as the onion evidence. It called the results encouraging but noted the small sample, said larger studies are needed, and said the best concentration, frequency and length of use are unknown.</p>
+<p>A 2022 commentary in the <i>Journal of Cosmetic Dermatology</i> (Paiewonsky and colleagues) listed onion juice among social media hair trends and said that overall there&rsquo;s little to no research supporting these trends for hair growth. It advised dermatologists to be aware of them and counsel patients.</p>
+
+<h2>Onion juice side effects</h2>
+<ul>
+<li><b>Skin redness:</b> the 2018 review (Hosking and colleagues, <i>Skin Appendage Disorders</i>) lists mild redness in 14 of 23 people in the onion juice group, about 61%.</li>
+<li><b>Smell:</b> every review mentions the unpleasant odor; the 2025 review says it could make it hard to keep using.</li>
+<li><b>Contact dermatitis:</b> the 2022 commentary lists it as a possible side effect of onion juice.</li>
+</ul>
+<p>The 2025 review mentions skin irritation as one possible way onion juice might work in alopecia areata. That&rsquo;s a theory, not a reason to irritate your scalp. Irritated or broken skin, or a rash, is a reason to stop and check with a clinician.</p>
+
+<h2>What does help alopecia areata?</h2>
+<p>NIAMS says corticosteroids, often as injections into the patches, are commonly used for patchy alopecia areata, and that JAK inhibitor medicines are approved for adults with severe alopecia areata. These are decisions for a dermatologist.</p>
+
+<h2>The honest bottom line</h2>
+<ul class="ticks">
+<li><b>One small 2002 trial</b> found more regrowth with onion juice than tap water, in alopecia areata only.</li>
+<li><b>It hasn&rsquo;t been tested</b> in female pattern hair loss or stress shedding, the common types of hair loss in midlife women.</li>
+<li><b>Alopecia areata often regrows on its own,</b> which makes small studies hard to read.</li>
+<li><b>Redness was common,</b> and the smell is real.</li>
+<li><b>Questions to ask a board-certified dermatologist:</b> What type of hair loss do I have? Is it patchy (alopecia areata) or diffuse? Which tests and treatments have evidence for my type?</li>
+</ul>
+<p>Other remedies we&rsquo;ve checked: <a href="/hair/rosemary-oil-hair-growth/">rosemary oil</a>, <a href="/hair/peppermint-oil-hair/">peppermint oil</a>, <a href="/hair/caffeine-shampoo-hair-loss/">caffeine shampoo</a> and <a href="/hair/pumpkin-seed-oil-hair/">pumpkin seed oil</a>. More in <a href="/hair/">Hair</a>.</p>""",
+ [("Hosking AM, Juhasz M, Atanaskova Mesinkovska N. Complementary and Alternative Treatments for Alopecia: A Comprehensive Review. Skin Appendage Disorders, 2018;5(2):72&ndash;89", "https://pmc.ncbi.nlm.nih.gov/articles/PMC6388561/"),
+  ("Ahmed A, Alali AM, Abdullah E, Alharbi MN, Alayoubi HM. Herbal Remedies for Hair Loss: A Review of Efficacy and Safety. Skin Appendage Disorders, 2025;11(4):360&ndash;371", "https://pmc.ncbi.nlm.nih.gov/articles/PMC12324729/"),
+  ("Paiewonsky B, Heinen N, Hordinsky M, Sadick N, Farah RS. Hairfluencer social media trends every dermatologist should know in 2021. Journal of Cosmetic Dermatology, 2022", "https://pmc.ncbi.nlm.nih.gov/articles/PMC10083897/"),
+  ("NIH National Institute of Arthritis and Musculoskeletal and Skin Diseases. Alopecia Areata: Diagnosis, Treatment, and Steps to Take", "https://www.niams.nih.gov/health-topics/alopecia-areata/diagnosis-treatment-and-steps-to-take")]),
 ]
 
 # Articles Vita pulled in the review sheet: never built or listed (paths in _src/pulled.json).
